@@ -2,11 +2,12 @@
   "latest_version": "2.4.0",
   "released_at": "2026-12-14",
   "changelog": [
-    "New Story Skills + Ricks Clips Viral Explainer Skill",
-    "Word-by-Word Pop Subtitles + Smooth Transitions",
-    "60fps RPG-Chibi Pixel Office + System Health Check",
-    "1-Click GitHub Auto-Updater"
+    "12 Trending Genres + Ricks Clips & Drama Story Skills",
+    "60fps RPG-Chibi Pixel Office + Live Progress HUD",
+    "Bot #5 Word-Pop Subtitles, Transitions & Brand Logo",
+    "1-Click GitHub Auto-Updater + System Health Check"
   ],
-  "patch_zip_url": "",
-  "full_installer_url": ""
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/v2.4.0/patch_v2.4.0.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/v2.4.0",
+  "sha256": "c56f79ee24ebb741f19da3524ab7a4dd8d508ca6dd49ea54350523f731469901"
 }
