@@ -1,13 +1,17 @@
 {
-  "latest_version": "2.4.0",
-  "released_at": "2026-12-14",
+  "latest_version": "2.5.0",
+  "released_at": "2026-12-15",
   "changelog": [
-    "12 Trending Genres + Ricks Clips & Drama Story Skills",
-    "60fps RPG-Chibi Pixel Office + Live Progress HUD",
-    "Bot #5 Word-Pop Subtitles, Transitions & Brand Logo",
-    "1-Click GitHub Auto-Updater + System Health Check"
+    "Optional Paid/Custom LLM Provider + Custom Base URL (OpenAI, Codex, Anthropic Claude, OpenRouter — Free Gemini stays default!)",
+    "Whole Dashboard Clean-Up (4-Group 2-Column Settings, Bigger Crisp Text, Sticky Quick-Nav Bar)",
+    "Smart Auto-Scroll + Attention Glow & Floating Jump Pill for Gate 1/2/3 & Bot #8 Approval Prompts",
+    "Smart Multi-Language Pipeline (Auto-Detect | Pure Tagalog | Pure English | Natural Taglish + Bilingual TL<->EN Subtitles)",
+    "Bot #5 Anti-Prompt-Leak Guard for Gemini Studio TTS (zero English instruction leaks)",
+    "Ricks Clips / Claude 3D Cartoon Style Lock (clean smooth low-poly 3D cartoon world, zero realistic grime)",
+    "Bot #8 Official Made-with-AI Disclosure Labels (YouTube, Facebook Reels, TikTok) + 48kHz yuv420p FB Reels Compliance",
+    "Auto-Generate New Stories Pause Toggle, 24/7 Delay Control (0m-60m), Voice Cloning Live Progress Bar, Clickable Error Guides & Live AI Brain Self-Improvement Inspector"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/v2.4.0/patch_v2.4.0.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/v2.4.0",
-  "sha256": "c56f79ee24ebb741f19da3524ab7a4dd8d508ca6dd49ea54350523f731469901"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/v2.5.0/patch_v2.5.0.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/v2.5.0",
+  "sha256": "e085771c9baf997bcde7245cbfa332fbfb91dfbd832ecff0c7169920947cd453"
 }
