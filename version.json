@@ -1,17 +1,14 @@
 {
-  "latest_version": "2.5.0",
+  "latest_version": "2.5.3",
   "released_at": "2026-12-15",
   "changelog": [
-    "Optional Paid/Custom LLM Provider + Custom Base URL (OpenAI, Codex, Anthropic Claude, OpenRouter — Free Gemini stays default!)",
-    "Whole Dashboard Clean-Up (4-Group 2-Column Settings, Bigger Crisp Text, Sticky Quick-Nav Bar)",
-    "Smart Auto-Scroll + Attention Glow & Floating Jump Pill for Gate 1/2/3 & Bot #8 Approval Prompts",
-    "Smart Multi-Language Pipeline (Auto-Detect | Pure Tagalog | Pure English | Natural Taglish + Bilingual TL<->EN Subtitles)",
-    "Bot #5 Anti-Prompt-Leak Guard for Gemini Studio TTS (zero English instruction leaks)",
-    "Ricks Clips / Claude 3D Cartoon Style Lock (clean smooth low-poly 3D cartoon world, zero realistic grime)",
-    "Bot #8 Official Made-with-AI Disclosure Labels (YouTube, Facebook Reels, TikTok) + 48kHz yuv420p FB Reels Compliance",
-    "Auto-Generate New Stories Pause Toggle, 24/7 Delay Control (0m-60m), Voice Cloning Live Progress Bar, Clickable Error Guides & Live AI Brain Self-Improvement Inspector"
+    "New: Live Active API Combo Display right on PC Hardware & Status card (Brain LLM + Studio Voice API + Active Combo summary)",
+    "Fix: Clicking the green 'Save & Activate AI Office' button now ALSO saves Paid/Custom LLM Provider (Groq/OpenRouter/OpenAI/Claude) automatically!",
+    "New: 1-Click Auto-Detect Live Models button for Groq, OpenRouter, OpenAI & Custom Base URLs + updated 2026 Groq models",
+    "Fix: Setup Modal LLM Provider dropdown no longer auto-resets during 3s live polling",
+    "Optional Paid/Custom LLM Provider + Custom Base URL (Free Gemini stays default!) + Whole Dashboard Clean-Up + Multi-Language + Ricks Clips 3D Cartoon Lock + Bot #8 AI Labels"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/v2.5.0/patch_v2.5.0.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/v2.5.0",
-  "sha256": "e085771c9baf997bcde7245cbfa332fbfb91dfbd832ecff0c7169920947cd453"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/v2.5.3/patch_v2.5.3.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/v2.5.3",
+  "sha256": "5537298b43c3336092c6a0cb33eeaa97f19c8712dafef03185b92a9c72e7a5c9"
 }
