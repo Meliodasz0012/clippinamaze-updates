@@ -1,13 +1,16 @@
 {
-  "latest_version": "2.9.3",
+  "latest_version": "3.0.0",
   "released_at": "2026-12-16",
   "changelog": [
-    "🌍 Global Language-Proof Google Flow Fix (`&hl=en` + Language-Agnostic Selectors): Nakita nating kapag naka-Filipino/Tagalog o ibang wika ang Google account (hal. 'Trigger ng mga setting', 'Bagong proyekto', 'Mga Proyekto', 'Magsimula'), nilalaktawan ito dati ng bot. Ngayon ay awtomatikong naka-`&hl=en` na ang lahat ng Flow account URLs AT naka-language-agnostic CSS classes (`button.settings-trigger-button`, `button.projects-grid-new-project-button`, `button.empty-chip`, `input.mdc-slider__input`) kaya gagana na sa LAHAT ng Google account kahit anong wika!",
-    "🛡️ Brand-New Google Flow Account Onboarding Bypass + Anti-Oscillation Flow Agent Guard + Auto-Switch Safety Net (v2.9.2+v2.9.3 combined).",
-    "⚙️ Fixed Orchestrator Idle-Paused TypeError kapag naka-PAUSE ang Auto-Generate Topics.",
+    "🛡️ ZERO-CREDIT-WASTE SHIELD (Fixed Long Story Dummy Bug + Fallback List): Naayos ang corrupted `custom_fallback_models` string parser (wala nang `'q' is not a valid model ID`), na-upgrade ang Master Blueprint Compiler (120s timeout, auto-fallback sa Gemini API, at marunong bumasa ng lahat ng ChatGPT bold/markdown formats), AT dinagdag ang Gate 1 Hard Anti-Dummy Shield — kung sakaling may paulit-ulit o dummy script, i-bo-block agad sa 0 Flow credits!",
+    "🎬 LIVE PER-CLIP PREVIEW + 1-CLICK REGEN & AUTO-VANISH: Sa loob ng Continuity & Scene Inspector (Gate 1+2), may live playable video preview bawat clip habang ginagawa — may `🛑 Stop Early` (iwas sayang credits sa Clip 1) at `🔁 Regen Clip #X` para ayusin ang nag-iisang sablay na clip (ligtas ang ibang clips!). Kusang titiklop kapag tapos na ang render.",
+    "⏱️ HARDWARE-CALIBRATED ETA + LIVE EDITOR %: Real-time `Bot #5 Editor: Clip X/Y (0-100%)` progress bar + `state/perf_stats.json` ETA na nakabase sa totoong bilis ng PC ng bawat user (active job + bawat naka-queue na topic).",
+    "🗑️ REMOVE FLOW ACCOUNT & CHROMIUM RESET: May `🗑️` button na per Google Flow account (inalis sa project at Auto-Switch rotation) + `🧹 Reset Chromium Accounts` button para magsimula ng malinis na logins.",
+    "🎨 SERIES THUMBNAIL STUDIO (100% Private Local): Auto-branded Episode 1, 2, 3... thumbnails (Series Title, Top-Right Brand Pill, Color Theme + Auto-Incrementing `EPISODE X: SUBTITLE` ribbon) na naka-save nang private sa sariling PC lang!",
+    "🏡 MINI OFFICE 'THE SIMS' EDITION: Pinag-isang 4 Merged Couple Suites (may Shower Room, TV Lounge, Dining Table & Cozy Bed), 🏓 1v1/2v2 Pickleball Court na may live ball physics & scoreboard, Puppy **Yuuna** 🐶 + **Mochi** 🐱, 3 NPC Staff (Kuya Marco, Ate Lorna, Kuya Jun), Zero-Snob full-stop interaction lock, at animated Hug / Kiss / Tampo-Lambing scenes!",
     "🔐 Protected Binary Update (.pyd native modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.9.3/patch_v2.9.3_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.9.3",
-  "sha256": "f1493ad739a55744a6bf49f7bd75af40b9b8f3504e599ae4c46cd2c4c5bb75c3"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.0/patch_v3.0.0_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.0",
+  "sha256": "6ce754753f108c23a4cffca11b890f449d1ca28de59710eab51d4d3eb6cb2d8c"
 }
