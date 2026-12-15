@@ -1,14 +1,14 @@
 {
-  "latest_version": "2.6.2",
+  "latest_version": "2.7.1",
   "released_at": "2026-12-15",
   "changelog": [
-    "Global Fix: Script Blueprint / Explicit Job Clip Duration (e.g., 15s) now ALWAYS takes priority over the global 360p_10s setting across Bot #3 Critic Council, Bot #4 Flow Engine & Orchestrator — while preserving 360p resolution credit savings!",
-    "CRITICAL FIX: Updated Bot #4 Flow Engine for Google Flow's redesigned homepage ('Quick Flows' -> automatically clicks 'Projects' tab -> '+ New project' -> enters '/project/' workspace)",
-    "New: Auto-Switch Google Flow Accounts (Mid-Project Failover across all signed-in Flow accounts + ON/OFF toggle)",
-    "New: Live Activity Logs now display BOTH Bot Pill + Active API/Account Pill + 1-Click 'Remove Custom API (Back to Free Gemini)' button",
-    "Fix: 50s (5x10s) Video Short-Script Bug — lowered auto-calibration threshold from >=150 to >=60 words so 50s projects finish at 43-49s instead of 25s"
+    "New: Google Flow Browser Mode ON/OFF Toggle (👻 Headless Background Mode vs 👀 Visible Debug Window — silent & pop-up-free background rendering, or switch to Visible anytime to inspect Flow errors!)",
+    "Fix: Added 1-Click 'Clear Errors' button on Pixel Office Error Monitor ('Last Failed' cards) & Dashboard Queue Tracker",
+    "Layer 1 Anti-Tamper Protection: 14 core IP, license, Flow & embedded prompt skill modules compiled into native Windows .pyd machine-code binaries (auto-cleans legacy plaintext files on client PCs!)",
+    "Layer 2 Online License Guard Ready: Supports Cloudflare Workers authoritative server time, remote Ban/Revoke, forced minVersion & 1-click Remote Renewal/Extend",
+    "Includes all v2.6.x fixes: Redesigned Google Flow UI support, 15s Script Blueprint priority over 360p_10s, Auto-Switch Flow Accounts, API-tagged Live Logs & 50s short-script fix"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.6.2/patch_v2.6.2.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.6.2",
-  "sha256": "a2f574e62cc3d3b1faee56ad6d6e0c1ed3360e5de042b64599654e0200f937eb"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.7.1/patch_v2.7.1_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.7.1",
+  "sha256": "2fdd05fab61589a311df37919ff2d18f113c858403cf73ffaad5b35c3bd20f31"
 }
