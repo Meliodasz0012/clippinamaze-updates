@@ -8,7 +8,7 @@
     "New: Live Activity Logs now display BOTH Bot Pill + Active API/Account Pill + 1-Click 'Remove Custom API (Back to Free Gemini)' button",
     "Fix: 50s (5x10s) Video Short-Script Bug — lowered auto-calibration threshold from >=150 to >=60 words so 50s projects finish at 43-49s instead of 25s"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/v2.6.2/patch_v2.6.2.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/v2.6.2",
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.6.2/patch_v2.6.2.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.6.2",
   "sha256": "a2f574e62cc3d3b1faee56ad6d6e0c1ed3360e5de042b64599654e0200f937eb"
 }
