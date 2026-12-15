@@ -1,14 +1,12 @@
 {
-  "latest_version": "2.7.2",
+  "latest_version": "2.8.0",
   "released_at": "2026-12-15",
   "changelog": [
-    "Layer 2 Online License Guard LIVE: Embedded Cloudflare Workers authoritative server-time, remote Ban/Revoke, forced minVersion & 1-click Remote Renewal directly inside compiled native .pyd binary!",
-    "New: Google Flow Browser Mode ON/OFF Toggle (👻 Headless Background Mode vs 👀 Visible Debug Window)",
-    "Fix: Added 1-Click 'Clear Errors' button on Pixel Office Error Monitor ('Last Failed' cards) & Dashboard Queue Tracker",
-    "Layer 1 Anti-Tamper Protection: 14 core IP, license, Flow & embedded prompt skill modules compiled into native Windows .pyd machine-code binaries (auto-cleans legacy plaintext files on client PCs!)",
-    "Includes all v2.6.x fixes: Redesigned Google Flow UI support, 15s Script Blueprint priority over 360p_10s, Auto-Switch Flow Accounts, API-tagged Live Logs & 50s short-script fix"
+    "MAJOR VOICE CLONER UPGRADE: Auto F0-Matched Gemini Studio Guide Voice (Puck/Fenrir/Orus/Aoede/Kore matched to client's true vocal pitch!) + removed destructive rubberband pitch-mangling & heavy LTAS -> 100% Free, Zero Sign-up, Night-and-Day Studio Clarity on Tagalog!",
+    "New: 1-Click '🔄 Auto-Restart Server' button right after applying a GitHub update (restarts the Python server & auto-reloads browser automatically — no more stuck old version badge!)",
+    "Includes all v2.7.x upgrades: Layer 1 Protected .pyd Engine + Layer 2 Live Cloudflare License Guard, Google Flow Headless Mode ON/OFF Toggle, Clear Errors Button, Redesigned Flow UI Fix, 15s Script Blueprint Priority & Auto-Switch Flow Accounts"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.7.2/patch_v2.7.2_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.7.2",
-  "sha256": "6f8c89105b8ba0dc6fb4aa799787c2c5ddbbb39739ebf627e66b37cc586d114f"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.8.0/patch_v2.8.0_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.8.0",
+  "sha256": "045fe0537ca769f90f802c13bcb717d55c0c5dc6daf86a841021a71adf78e2ed"
 }
