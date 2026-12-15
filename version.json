@@ -1,14 +1,14 @@
 {
-  "latest_version": "2.7.1",
+  "latest_version": "2.7.2",
   "released_at": "2026-12-15",
   "changelog": [
-    "New: Google Flow Browser Mode ON/OFF Toggle (👻 Headless Background Mode vs 👀 Visible Debug Window — silent & pop-up-free background rendering, or switch to Visible anytime to inspect Flow errors!)",
+    "Layer 2 Online License Guard LIVE: Embedded Cloudflare Workers authoritative server-time, remote Ban/Revoke, forced minVersion & 1-click Remote Renewal directly inside compiled native .pyd binary!",
+    "New: Google Flow Browser Mode ON/OFF Toggle (👻 Headless Background Mode vs 👀 Visible Debug Window)",
     "Fix: Added 1-Click 'Clear Errors' button on Pixel Office Error Monitor ('Last Failed' cards) & Dashboard Queue Tracker",
     "Layer 1 Anti-Tamper Protection: 14 core IP, license, Flow & embedded prompt skill modules compiled into native Windows .pyd machine-code binaries (auto-cleans legacy plaintext files on client PCs!)",
-    "Layer 2 Online License Guard Ready: Supports Cloudflare Workers authoritative server time, remote Ban/Revoke, forced minVersion & 1-click Remote Renewal/Extend",
     "Includes all v2.6.x fixes: Redesigned Google Flow UI support, 15s Script Blueprint priority over 360p_10s, Auto-Switch Flow Accounts, API-tagged Live Logs & 50s short-script fix"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.7.1/patch_v2.7.1_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.7.1",
-  "sha256": "2fdd05fab61589a311df37919ff2d18f113c858403cf73ffaad5b35c3bd20f31"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.7.2/patch_v2.7.2_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.7.2",
+  "sha256": "6f8c89105b8ba0dc6fb4aa799787c2c5ddbbb39739ebf627e66b37cc586d114f"
 }
