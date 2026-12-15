@@ -1,14 +1,14 @@
 {
-  "latest_version": "2.5.3",
+  "latest_version": "2.6.2",
   "released_at": "2026-12-15",
   "changelog": [
-    "New: Live Active API Combo Display right on PC Hardware & Status card (Brain LLM + Studio Voice API + Active Combo summary)",
-    "Fix: Clicking the green 'Save & Activate AI Office' button now ALSO saves Paid/Custom LLM Provider (Groq/OpenRouter/OpenAI/Claude) automatically!",
-    "New: 1-Click Auto-Detect Live Models button for Groq, OpenRouter, OpenAI & Custom Base URLs + updated 2026 Groq models",
-    "Fix: Setup Modal LLM Provider dropdown no longer auto-resets during 3s live polling",
-    "Optional Paid/Custom LLM Provider + Custom Base URL (Free Gemini stays default!) + Whole Dashboard Clean-Up + Multi-Language + Ricks Clips 3D Cartoon Lock + Bot #8 AI Labels"
+    "Global Fix: Script Blueprint / Explicit Job Clip Duration (e.g., 15s) now ALWAYS takes priority over the global 360p_10s setting across Bot #3 Critic Council, Bot #4 Flow Engine & Orchestrator — while preserving 360p resolution credit savings!",
+    "CRITICAL FIX: Updated Bot #4 Flow Engine for Google Flow's redesigned homepage ('Quick Flows' -> automatically clicks 'Projects' tab -> '+ New project' -> enters '/project/' workspace)",
+    "New: Auto-Switch Google Flow Accounts (Mid-Project Failover across all signed-in Flow accounts + ON/OFF toggle)",
+    "New: Live Activity Logs now display BOTH Bot Pill + Active API/Account Pill + 1-Click 'Remove Custom API (Back to Free Gemini)' button",
+    "Fix: 50s (5x10s) Video Short-Script Bug — lowered auto-calibration threshold from >=150 to >=60 words so 50s projects finish at 43-49s instead of 25s"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/v2.5.3/patch_v2.5.3.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/v2.5.3",
-  "sha256": "5537298b43c3336092c6a0cb33eeaa97f19c8712dafef03185b92a9c72e7a5c9"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/v2.6.2/patch_v2.6.2.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/v2.6.2",
+  "sha256": "a2f574e62cc3d3b1faee56ad6d6e0c1ed3360e5de042b64599654e0200f937eb"
 }
