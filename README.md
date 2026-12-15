@@ -4,7 +4,7 @@
 
 ## 🔑 Paano Makakuha ng FREE Beta License Key?
 
-1. I-download ang **Full Plug-and-Play Installer ZIP** sa [Releases](https://github.com/Meliodasz0012/clippinamaze-updates/releases).
+1. I-download ang **Full Plug-and-Play Installer ZIP** sa [Dito!]([https://github.com/Meliodasz0012/clippinamaze-updates/releases](https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.4.0)).
 2. I-extract at buksan ang app ➔ lalabas ang **PC Device ID** mo (`AIO-XXXX-XXXX-XXXX`).
 3. **Sumali sa aming Official Beta Group Chat** para makakuha ng **100% FREE Beta License Key**, updates, at support:
 
