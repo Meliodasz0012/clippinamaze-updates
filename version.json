@@ -1,16 +1,14 @@
 {
-  "latest_version": "3.0.0",
+  "latest_version": "3.0.2",
   "released_at": "2026-12-16",
   "changelog": [
-    "🛡️ ZERO-CREDIT-WASTE SHIELD (Fixed Long Story Dummy Bug + Fallback List): Naayos ang corrupted `custom_fallback_models` string parser (wala nang `'q' is not a valid model ID`), na-upgrade ang Master Blueprint Compiler (120s timeout, auto-fallback sa Gemini API, at marunong bumasa ng lahat ng ChatGPT bold/markdown formats), AT dinagdag ang Gate 1 Hard Anti-Dummy Shield — kung sakaling may paulit-ulit o dummy script, i-bo-block agad sa 0 Flow credits!",
-    "🎬 LIVE PER-CLIP PREVIEW + 1-CLICK REGEN & AUTO-VANISH: Sa loob ng Continuity & Scene Inspector (Gate 1+2), may live playable video preview bawat clip habang ginagawa — may `🛑 Stop Early` (iwas sayang credits sa Clip 1) at `🔁 Regen Clip #X` para ayusin ang nag-iisang sablay na clip (ligtas ang ibang clips!). Kusang titiklop kapag tapos na ang render.",
-    "⏱️ HARDWARE-CALIBRATED ETA + LIVE EDITOR %: Real-time `Bot #5 Editor: Clip X/Y (0-100%)` progress bar + `state/perf_stats.json` ETA na nakabase sa totoong bilis ng PC ng bawat user (active job + bawat naka-queue na topic).",
-    "🗑️ REMOVE FLOW ACCOUNT & CHROMIUM RESET: May `🗑️` button na per Google Flow account (inalis sa project at Auto-Switch rotation) + `🧹 Reset Chromium Accounts` button para magsimula ng malinis na logins.",
-    "🎨 SERIES THUMBNAIL STUDIO (100% Private Local): Auto-branded Episode 1, 2, 3... thumbnails (Series Title, Top-Right Brand Pill, Color Theme + Auto-Incrementing `EPISODE X: SUBTITLE` ribbon) na naka-save nang private sa sariling PC lang!",
-    "🏡 MINI OFFICE 'THE SIMS' EDITION: Pinag-isang 4 Merged Couple Suites (may Shower Room, TV Lounge, Dining Table & Cozy Bed), 🏓 1v1/2v2 Pickleball Court na may live ball physics & scoreboard, Puppy **Yuuna** 🐶 + **Mochi** 🐱, 3 NPC Staff (Kuya Marco, Ate Lorna, Kuya Jun), Zero-Snob full-stop interaction lock, at animated Hug / Kiss / Tampo-Lambing scenes!",
+    "🛡️ GLOBAL CUSTOM API ➔ GOOGLE GEMINI AUTO-FAILOVER SHIELD: Kapag nag-offline, nag-timeout, o nag-503/429 ang active Custom LLM API (OpenRouter/Nemotron, Groq, OpenAI, Claude, DeepSeek, Ollama), magre-retry muna ang bots + fallback models, at kapag down pa rin ay kusang lilipat lahat ng bots (#1–#3, #6, #7, Blueprint, Subtitles) sa backup Google Gemini API key nang tuloy-tuloy — plus 5-minute provider cooldown para zero wasted time habang down ang external API!",
+    "📡 LIVE API KEYS STATUS INSIDE PC HARDWARE CARD: May malinis at non-cluttered nang live online status pills (🟢 Online / 🟡 Failover ➔ Gemini / 🔴 Offline + 🛡️ Auto-Failover ON badge + 🔄 Ping Now button) direkta sa loob ng PC Hardware & Status card — zero LLM quota ang gamit sa checking!",
+    "🛤️ MINI OFFICE WIDE 2-WAY PATHWAYS + REAL-TIME SIDESTEPPING AVOIDANCE: Pinalapad nang halos 2x–3x ang Upper Atrium Boulevard, Lower Promenade (72px), at Center Vertical Breezeway (88px) na may 2-way right-hand traffic lanes + real-time sidestepping steering para kusang umiiwas at nagbibigayan ang mga bots kapag nagkakasalubong!",
+    "🏓 PICKLEBALL COURT CLEAN SPORT RULES (NO CUDDLE/KISS/STICK): Bawal na ang couple cuddling, kiss, holding hands, o pagdidikit sa Pickleball Court — naka-lock sa kanya-kanyang Left/Right baseline at maluwag na 2v2 lanes (strict max 4 players) para malinis at totoong laban tignan!",
     "🔐 Protected Binary Update (.pyd native modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.0/patch_v3.0.0_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.0",
-  "sha256": "6ce754753f108c23a4cffca11b890f449d1ca28de59710eab51d4d3eb6cb2d8c"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.2/patch_v3.0.2_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.2",
+  "sha256": "9d12bfdc5b56a64ca9643c9810932acb080d8665d724c57a0998ee3688159384"
 }
