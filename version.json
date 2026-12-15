@@ -1,12 +1,14 @@
 {
-  "latest_version": "2.8.0",
+  "latest_version": "2.8.1",
   "released_at": "2026-12-15",
   "changelog": [
-    "MAJOR VOICE CLONER UPGRADE: Auto F0-Matched Gemini Studio Guide Voice (Puck/Fenrir/Orus/Aoede/Kore matched to client's true vocal pitch!) + removed destructive rubberband pitch-mangling & heavy LTAS -> 100% Free, Zero Sign-up, Night-and-Day Studio Clarity on Tagalog!",
-    "New: 1-Click '🔄 Auto-Restart Server' button right after applying a GitHub update (restarts the Python server & auto-reloads browser automatically — no more stuck old version badge!)",
-    "Includes all v2.7.x upgrades: Layer 1 Protected .pyd Engine + Layer 2 Live Cloudflare License Guard, Google Flow Headless Mode ON/OFF Toggle, Clear Errors Button, Redesigned Flow UI Fix, 15s Script Blueprint Priority & Auto-Switch Flow Accounts"
+    "NEW: 3-Engine 1:1 Voice Cloner Selector in Dashboard Settings (with detailed speed, RAM, quality & language guide per engine — 100% FREE, Local, Zero Sign-Up!):",
+    "  1) Fast Studio Tagalog (Chatterbox Q8 + Auto F0 Studio Guide) — Recommended Default: pinakamabilis, pinakalinaw sa Tagalog/Taglish, ~550 MB",
+    "  2) Studio HD Non-Quantized (Chatterbox FP32 + Auto F0 Studio Guide) — Pinakamalinis na raw 1:1 voice fidelity (auto-downloads ~1.07 GB on first use, ideal for 16GB+ RAM PCs)",
+    "  3) F5-TTS Zero-Shot ONNX (English/ZH) — Direct zero-shot text-to-speech cloning (auto-downloads ~678 MB on first use; slower on CPU-only PCs)",
+    "Includes all v2.8.0 & v2.7.x upgrades: Auto F0-Matched Studio Guide Voice (Puck/Fenrir/Orus/Aoede/Kore), 1-Click Auto-Restart Server after GitHub updates, Layer 1 Protected .pyd + Layer 2 Live Cloudflare License Guard, Flow Headless Toggle & Clear Errors"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.8.0/patch_v2.8.0_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.8.0",
-  "sha256": "045fe0537ca769f90f802c13bcb717d55c0c5dc6daf86a841021a71adf78e2ed"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.8.1/patch_v2.8.1_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.8.1",
+  "sha256": "7f546e6508126001adda5789344fa7fae938f51064921689b0ddabcc1f744f7e"
 }
