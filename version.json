@@ -1,11 +1,12 @@
 {
-  "latest_version": "2.8.3",
+  "latest_version": "2.8.4",
   "released_at": "2026-12-15",
   "changelog": [
-    "NEW: Direct '💬 Join Official Beta GC' button right on the License Activation Lock Screen so testers can easily join the official Group Chat to request or renew a free Beta Key!",
-    "Includes all v2.8.2 & v2.8.1 fixes: F5-TTS-ONNX NameError hotfix, Pending Voice Review '🗑️ Itapon' Windows lock fix + floating top-right Toast notifications, 3-Engine 1:1 Voice Cloner Selector, Auto F0-Matched Studio Guide Voice, and 1-Click Auto-Restart Server"
+    "CRITICAL AUTO-UPDATER FIX: Fixed Windows locked .pyd DLL PermissionError when updating from v2.7.2+ -> future 1-Click Auto-Updates now safely swap live compiled .pyd binaries & skip unchanged files cleanly!",
+    "Fixed /api/system/apply-update to return clear error messages instead of HTTP 500 & allow updates even on UPDATE_REQUIRED screens",
+    "Includes all v2.8.3 / v2.8.2 / v2.8.1 features: Direct '💬 Join Official Beta GC' button on License Lock Screen, F5-TTS-ONNX & Pending Voice '🗑️ Itapon' fixes, floating top-right Toast notifications, 3-Engine 1:1 Voice Cloner Selector, Auto F0-Matched Studio Guide Voice, and 1-Click Auto-Restart Server"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.8.3/patch_v2.8.3_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.8.3",
-  "sha256": "12fdce85a99af023d5297a688ff7450af2d49287edef6cc817911aaee74a2250"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.8.4/patch_v2.8.4_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.8.4",
+  "sha256": "ced68c93cbbdba3cee8213e5a3f88a1d52d4ebfce7ecc2109a9faf96c6bafa57"
 }
