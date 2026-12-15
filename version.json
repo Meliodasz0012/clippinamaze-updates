@@ -1,12 +1,13 @@
 {
-  "latest_version": "2.9.1",
+  "latest_version": "2.9.3",
   "released_at": "2026-12-16",
   "changelog": [
-    "NEW: Private Local Series Character Vault & Script Import Character Reference Lock — i-save ang sarili mong host/narrator o recurring series characters (1-3 solo photos, 100% private sa PC mo lang!) + magdagdag ng Episode Main Characters (Character 2, 3...) sa Script Import na may smart per-scene matching sa Bot #4 Flow (zero photobombing sa ibang scenes!)",
-    "FIX: Mini Pixel Office 2-Line Word-Wrapped HD Chat Bubbles (zero putol na chats at full emails/statuses!) + Tagalog spelling fix ('Sinisilip')",
-    "Includes all v2.9.0 & v2.8.5 upgrades: Physical Couple Animations (Holding Hands, Warm Hugs, Cheek Kisses + Witness Chismis), Anti-Repeat Multi-Turn Office Chismisan & Greetings, Roaming Pet Cat 'Mochi' 🐱, Smart Flow 15s Auto-Switch Account & First-Time Onboarding Popup Bypass"
+    "🌍 Global Language-Proof Google Flow Fix (`&hl=en` + Language-Agnostic Selectors): Nakita nating kapag naka-Filipino/Tagalog o ibang wika ang Google account (hal. 'Trigger ng mga setting', 'Bagong proyekto', 'Mga Proyekto', 'Magsimula'), nilalaktawan ito dati ng bot. Ngayon ay awtomatikong naka-`&hl=en` na ang lahat ng Flow account URLs AT naka-language-agnostic CSS classes (`button.settings-trigger-button`, `button.projects-grid-new-project-button`, `button.empty-chip`, `input.mdc-slider__input`) kaya gagana na sa LAHAT ng Google account kahit anong wika!",
+    "🛡️ Brand-New Google Flow Account Onboarding Bypass + Anti-Oscillation Flow Agent Guard + Auto-Switch Safety Net (v2.9.2+v2.9.3 combined).",
+    "⚙️ Fixed Orchestrator Idle-Paused TypeError kapag naka-PAUSE ang Auto-Generate Topics.",
+    "🔐 Protected Binary Update (.pyd native modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.9.1/patch_v2.9.1_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.9.1",
-  "sha256": "511ad8de57faa071d40d6bb329faf907de793ad13556bcfd15faeaac59801bf0"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.9.3/patch_v2.9.3_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.9.3",
+  "sha256": "f1493ad739a55744a6bf49f7bd75af40b9b8f3504e599ae4c46cd2c4c5bb75c3"
 }
