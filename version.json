@@ -1,12 +1,11 @@
 {
-  "latest_version": "2.8.2",
+  "latest_version": "2.8.3",
   "released_at": "2026-12-15",
   "changelog": [
-    "HOTFIX: Fixed F5-TTS-ONNX Voice Cloner crash ('name get_client_voice_reference is not defined') — now properly loads client voice reference with safe fallback & automatic rollback if preview fails",
-    "HOTFIX: Fixed Pending Voice Review '🗑️ Itapon' / '✅ Aprubahan' buttons — releases browser audio file lock on Windows, always deletes pending entry cleanly, adds instant '⏳ Tinatapon...' feedback, and upgrades Dashboard toast notifications to floating top-right so feedback is always visible even when scrolled down",
-    "Includes all v2.8.1 & v2.8.0 features: 3-Engine 1:1 Voice Cloner Selector (Fast Studio Tagalog Q8 / Studio HD FP32 / F5-TTS ONNX), Auto F0-Matched Studio Guide Voice, 1-Click Auto-Restart Server, Layer 1 Protected .pyd & Layer 2 Live Cloudflare License Guard"
+    "NEW: Direct '💬 Join Official Beta GC' button right on the License Activation Lock Screen so testers can easily join the official Group Chat to request or renew a free Beta Key!",
+    "Includes all v2.8.2 & v2.8.1 fixes: F5-TTS-ONNX NameError hotfix, Pending Voice Review '🗑️ Itapon' Windows lock fix + floating top-right Toast notifications, 3-Engine 1:1 Voice Cloner Selector, Auto F0-Matched Studio Guide Voice, and 1-Click Auto-Restart Server"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.8.2/patch_v2.8.2_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.8.2",
-  "sha256": "820508cb5fc3fe41c9fb6ee679e57c555f0866fccb13c0b59b9159da939f0b61"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/2.8.3/patch_v2.8.3_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/2.8.3",
+  "sha256": "12fdce85a99af023d5297a688ff7450af2d49287edef6cc817911aaee74a2250"
 }
