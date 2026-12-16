@@ -1,14 +1,16 @@
 {
-  "latest_version": "3.0.5",
-  "released_at": "2026-12-16",
+  "latest_version": "3.0.7",
+  "released_at": "2026-12-17",
   "changelog": [
-    "🚪 MINI OFFICE CLEAN DOORWAY PATHFINDING + GUARANTEED-VALID SPARKLE BLINK: Tinanggal ang invisible doorway clamp bug na nagpapauntog sa mga bots sa pinto — ngayon ay diretso at malinis nang pumapasok/lumalabas sa lahat ng pinto ang 8 bots, may malinis na 2-way corridor lanes, at guaranteed-valid forward Sparkle Blink (hindi kailanman tatalon sa pader) kapag may traffic!",
-    "⏱️ MINI OFFICE LIVE ESTIMATED TIME (ETA) + LIVE BOT #5 EDITOR % BAR RESTORED: Balik na sa Live Office Monitor HUD ang `⏱️ Est. Left`, live per-clip % strip ni Bot #5 Editor, at Total Queue ETA sa parehong embedded at `/office` page!",
-    "✋ OPTIONAL 'HOLD BEFORE EDITOR' BUTTON (REVIEW CLIPS FIRST): May 1-click `✋ Hold Before Editor: OFF/ON` toggle na sa Gate 1+2 Inspector bar para kung gusto mong i-review at i-Regen muna nang kalmado ang lahat ng clips bago mag-Editor, hihintayin muna ni Bot #5 Editor ang click mo sa `🎬 All Clips OK ➔ Start Editor`!",
-    "🖼️ CUSTOM READY THUMBNAIL UPLOAD (100% AS-IS) + BROADCAST-GRADE SERIES PRESETS + LOW-RAM LAUNCHER: Kasama na ang Ready Thumbnail upload (zero dagdag na text), 3-stop metallic Series Presets, at low-RAM `0_START_LOCALHOST_DASHBOARD.bat`!",
-    "🔐 Protected Binary Update (.pyd native modules + Layer 2 Online License Guard)"
+    "💬 EMBEDDED 8-BOT AI OFFICE TEAM CHAT (KAUSAPIN & UTUSAN SA LOOB NG OFFICE!): Nakatanim na mismo sa ilalim ng Pixel Office (wala nang floating popup!) — pwede mong kausapin nang natural (Taglish/English) sina Amadz, Keira, Hana, Ren, Sora, Yuki, Luna, at Kai at utusan silang mag-Stop/Resume Bot, Queue Story, Save Permanent Brain Rules, Regen Clip, Direct Stitch, Headless ON/OFF, o Clear Errors!",
+    "🗣️ CHARACTER VOICE BIBLE (KEIRA) + 🔍 GATE 2 FACE/OUTFIT DRIFT CHECK (HANA): Pwede nang maglagay ng 'Paraan ng Pagsasalita' (hal. mababa at mabagal, mapang-asar, nanginginig sa takot) kada character sa Vault/Blueprint, at ikinukumpara na ni Hana ang mukha/outfit sa bawat clip laban sa reference (max 1 auto-retry/clip para tipid sa credits)!",
+    "🎬 DIRECT STITCH (NO EXTRA EDIT) + NON-BLOCKING GATE 2.5 + INSTANT (<1s) CANCEL: Pagkatapos ng Flow clips, pwede mong panoorin lahat muna at piliin kung Direct Stitch (0 tapyas sa audio!), Smart Auto-Edit, o Save Raw Clips Only + may Global Single-GPU Editor Lock (iwas 2x sabay na Real-ESRGAN!).",
+    "☑️ MULTI-ERROR CHECKBOX REGEN + ANTI-DEAD-AIR AUDIO GUARD + CHARACTER LOCK RESCUE: Pwede nang mag-check ng sabay-sabay na errors sa Regen Clip (🔇 Mahabang Dead Air + ✂️ Putol na Linya + 🎭 Mali Character + 🔊 Boses + 🖼️ Visual), may Gate 2 audio silence check, at 100% preserved ang Character Identity Lock!",
+    "⚡ SMART STICKY CIRCUIT-BREAKER API FAILOVER + WINDOWS FFMPEG DEADLOCK FIX: Tinatandaan na ang mabilis na healthy Gemini model, zero 2-3 min stalls, tahimik na vision routing, at inayos ang Windows pipe timeout sa mahahabang Re-Edit/Upscale jobs + 3x auto-retry sa License Online Check.",
+    "🔔 IN-DASHBOARD PATCH NOTES & FIXES NOTIFICATION CENTER: Bagong Notification Bell + NEW badge sa taas ng Dashboard para makita agad ng lahat ng testers ang lahat ng bagong dagdag at naayos na bugs!",
+    "🔐 Protected Binary Update (46 native .pyd modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.5/patch_v3.0.5_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.5",
-  "sha256": "682044f4e8ce684b3ad3a0e3d49cf77f7dffe42de750f2c68df35fa87d4dda5a"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.7/patch_v3.0.7_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.7",
+  "sha256": "834412cdd501f3e734df455f0172d46eb520f4ed7398edeaed486e96a63e60d9"
 }
