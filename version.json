@@ -1,14 +1,14 @@
 {
-  "latest_version": "3.0.2",
+  "latest_version": "3.0.5",
   "released_at": "2026-12-16",
   "changelog": [
-    "🛡️ GLOBAL CUSTOM API ➔ GOOGLE GEMINI AUTO-FAILOVER SHIELD: Kapag nag-offline, nag-timeout, o nag-503/429 ang active Custom LLM API (OpenRouter/Nemotron, Groq, OpenAI, Claude, DeepSeek, Ollama), magre-retry muna ang bots + fallback models, at kapag down pa rin ay kusang lilipat lahat ng bots (#1–#3, #6, #7, Blueprint, Subtitles) sa backup Google Gemini API key nang tuloy-tuloy — plus 5-minute provider cooldown para zero wasted time habang down ang external API!",
-    "📡 LIVE API KEYS STATUS INSIDE PC HARDWARE CARD: May malinis at non-cluttered nang live online status pills (🟢 Online / 🟡 Failover ➔ Gemini / 🔴 Offline + 🛡️ Auto-Failover ON badge + 🔄 Ping Now button) direkta sa loob ng PC Hardware & Status card — zero LLM quota ang gamit sa checking!",
-    "🛤️ MINI OFFICE WIDE 2-WAY PATHWAYS + REAL-TIME SIDESTEPPING AVOIDANCE: Pinalapad nang halos 2x–3x ang Upper Atrium Boulevard, Lower Promenade (72px), at Center Vertical Breezeway (88px) na may 2-way right-hand traffic lanes + real-time sidestepping steering para kusang umiiwas at nagbibigayan ang mga bots kapag nagkakasalubong!",
-    "🏓 PICKLEBALL COURT CLEAN SPORT RULES (NO CUDDLE/KISS/STICK): Bawal na ang couple cuddling, kiss, holding hands, o pagdidikit sa Pickleball Court — naka-lock sa kanya-kanyang Left/Right baseline at maluwag na 2v2 lanes (strict max 4 players) para malinis at totoong laban tignan!",
+    "🚪 MINI OFFICE CLEAN DOORWAY PATHFINDING + GUARANTEED-VALID SPARKLE BLINK: Tinanggal ang invisible doorway clamp bug na nagpapauntog sa mga bots sa pinto — ngayon ay diretso at malinis nang pumapasok/lumalabas sa lahat ng pinto ang 8 bots, may malinis na 2-way corridor lanes, at guaranteed-valid forward Sparkle Blink (hindi kailanman tatalon sa pader) kapag may traffic!",
+    "⏱️ MINI OFFICE LIVE ESTIMATED TIME (ETA) + LIVE BOT #5 EDITOR % BAR RESTORED: Balik na sa Live Office Monitor HUD ang `⏱️ Est. Left`, live per-clip % strip ni Bot #5 Editor, at Total Queue ETA sa parehong embedded at `/office` page!",
+    "✋ OPTIONAL 'HOLD BEFORE EDITOR' BUTTON (REVIEW CLIPS FIRST): May 1-click `✋ Hold Before Editor: OFF/ON` toggle na sa Gate 1+2 Inspector bar para kung gusto mong i-review at i-Regen muna nang kalmado ang lahat ng clips bago mag-Editor, hihintayin muna ni Bot #5 Editor ang click mo sa `🎬 All Clips OK ➔ Start Editor`!",
+    "🖼️ CUSTOM READY THUMBNAIL UPLOAD (100% AS-IS) + BROADCAST-GRADE SERIES PRESETS + LOW-RAM LAUNCHER: Kasama na ang Ready Thumbnail upload (zero dagdag na text), 3-stop metallic Series Presets, at low-RAM `0_START_LOCALHOST_DASHBOARD.bat`!",
     "🔐 Protected Binary Update (.pyd native modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.2/patch_v3.0.2_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.2",
-  "sha256": "9d12bfdc5b56a64ca9643c9810932acb080d8665d724c57a0998ee3688159384"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.5/patch_v3.0.5_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.5",
+  "sha256": "682044f4e8ce684b3ad3a0e3d49cf77f7dffe42de750f2c68df35fa87d4dda5a"
 }
