@@ -4,7 +4,7 @@
 
 ## 🔑 Paano Makakuha ng FREE Beta License Key?
 
-1. I-download ang **Full Plug-and-Play Installer ZIP** [ClippinAmaze AI Office v3.0.8 Updated Full Installer]([https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.8/AI-Office-v2-OptionB-PlugAndPlay.zip]).
+1. I-download ang **Full Plug-and-Play Installer ZIP** [ClippinAmaze AI Office v3.0.8 Updated Full Installer](https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.8/AI-Office-v2-OptionB-PlugAndPlay.zip).
 2. I-extract at buksan ang app ➔ lalabas ang **PC Device ID** mo (`AIO-XXXX-XXXX-XXXX`).
 3. **Sumali sa aming Official Beta Group Chat** para makakuha ng **100% FREE Beta License Key**, updates, at support:
 
