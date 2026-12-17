@@ -1,18 +1,16 @@
 {
-  "latest_version": "3.0.8",
+  "latest_version": "3.0.9",
   "released_at": "2026-12-17",
   "changelog": [
-    "✨ 🎁 Automatic 3-Day Free Starter Pass (Zero Lock Screen sa Unang Bukas!): Bawat bagong PC ay awtomatikong may 3-Day (72-Hour) Free Starter Pass pagkabukas ng Dashboard para makapag-test agad, at may 1-click Official Beta GC link para sa 100% LIBRENG Extended Beta Key!",
-    "✨ 💬 True In-Office Live Chat (Walang Putol / Walang Text Limit!): Naka-embed na mismo sa loob ng Pixel Office ang chat bar at sumasagot nang direkta sa office canvas ang 8 chibi bots na may full multi-line speech bubbles (zero character/line truncation!).",
-    "✨ 📂 Saved Raw Clips Switcher & 1-Click Resume: Hindi na kailanman mawawala sa Dashboard ang mga na-save na raw MP4 clips kahit mag-FAILED o CANCELLED ang project — pwede mong panoorin, i-Regen, o pindutin ang ▶️ Resume & Tapusin nang hindi nasasayang ang tapos nang clips!",
-    "✨ 🎬 ChatGPT-Grade 5-Part Story Architect & Automated Script Doctor (Bot #1 & #2): Mas matalinong cold-open hook sa 0.0s, 'PERO/KAYA' escalation, malinaw na Off-Camera V.O. vs On-Camera Speaker lock, at auto-fix ng Tagalog typos at passive staring prompts.",
-    "✨ ☑️ 11-Option Multi-Error Regen & Smarter Bot #3 Forensics: Nadagdag ang '🙊 Maling Character Nagsalita / VO Dapat', '⏳ Mahabang Intro Dead Air', '🧍 Nakatulala / Walang Action -> Naghabol', '👄 Imbentong Salita / Gibberish sa Dulo', at '👻 Extra Tao / Mali Prop', kasama ang auto-detection ni Bot #3.",
-    "🛠️ 🎥 Permanent Flow Start Frame Fallback: Kapag nagbago o nawala ang 'Start Frame' chip sa Google Flow Frames mode, kusang lilipat si Bot #4 sa Ingredients / Video mode nang zero crash (hindi na mapuputol sa gitna ang episode!).",
-    "🛠️ 🎭 Private Character Vault Live Photo Preview & Save Fix: Inayos ang '[object Object]' toast error kapag nagse-save ng bagong character sa Vault at may instant thumbnail preview na agad pagka-pili ng reference photos.",
-    "🛠️ 🖼️ Ready Thumbnail & Series Preset Upload Refresh Fix: Inayos ang 'ReferenceError: refresh is not defined' toast pagkatapos mag-upload ng Ready Thumbnail o Series Preset.",
-    "🔐 ClippinAmaze AI Office v3.0.8 Protected Binary Update (46 native .pyd modules + Layer 2 Online License Guard)"
+    "✨ 🛡️ Safe Non-JSON Error Toast Parser: Hindi na kailanman lalabas ang nakakalitong 'Unexpected token I, Internal S... is not valid JSON' error sa Dashboard.",
+    "✨ 🔐 Windows File-Lock Safe Regen Unlink: Ligtas na natatanggal ang sablay na clip kahit bukas pa ang video preview sa browser (walang WinError 32 lock!).",
+    "✨ 🎥 Resilient Flow Entry JS-Click Fallback: May automatic overlay-dismiss + JS-click fallback na si Bot #4 kapag mabagal mag-load ang Google Flow Projects button.",
+    "🛠️ 🔁 Regen Clip HTTP 500 Fix (`_REEDIT_JOBS` NameError): Inayos ang crash sa `/api/job/regen-clip` matapos mag-delete/update ng clip — ngayon ay 100% malinis ang green confirmation toast at automatic nagsi-start si Bot #4 kahit naka-stop ang worker!",
+    "🛠️ 🔄 Auto-Restart Server (`sys` NameError) & Watermark / Office Chat Settings Commands (`update_bot_config_toml`) Fix: Gumagana na nang 100% ang 1-click Auto-Restart Server pagkatapos ng GitHub patch, ang Watermark upload/clear, at ang Chat commands para sa Direct Stitch / Headless Mode.",
+    "🛠️ 🎥 Flow New-Project Button Click Timeout Guard: May automatic JS-click fallback at overlay-dismiss retry na si Bot #4 kapag mabagal mag-load ang Google Flow Projects grid.",
+    "🔐 ClippinAmaze AI Office v3.0.9 Protected Binary Update (46 native .pyd modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.8/patch_v3.0.8_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.8",
-  "sha256": "4291229ab87ec16c7c7fdb0b510e6fee9f2e17e6d8837c15b7f39039e5173eca"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.9/patch_v3.0.9_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.9",
+  "sha256": "493c3fc97cfc6c0424f61121c67f0a92d65194ff84f99624fe1457ddc9b1002b"
 }
