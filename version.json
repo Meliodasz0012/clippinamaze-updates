@@ -1,16 +1,18 @@
 {
-  "latest_version": "3.0.7",
+  "latest_version": "3.0.8",
   "released_at": "2026-12-17",
   "changelog": [
-    "💬 EMBEDDED 8-BOT AI OFFICE TEAM CHAT (KAUSAPIN & UTUSAN SA LOOB NG OFFICE!): Nakatanim na mismo sa ilalim ng Pixel Office (wala nang floating popup!) — pwede mong kausapin nang natural (Taglish/English) sina Amadz, Keira, Hana, Ren, Sora, Yuki, Luna, at Kai at utusan silang mag-Stop/Resume Bot, Queue Story, Save Permanent Brain Rules, Regen Clip, Direct Stitch, Headless ON/OFF, o Clear Errors!",
-    "🗣️ CHARACTER VOICE BIBLE (KEIRA) + 🔍 GATE 2 FACE/OUTFIT DRIFT CHECK (HANA): Pwede nang maglagay ng 'Paraan ng Pagsasalita' (hal. mababa at mabagal, mapang-asar, nanginginig sa takot) kada character sa Vault/Blueprint, at ikinukumpara na ni Hana ang mukha/outfit sa bawat clip laban sa reference (max 1 auto-retry/clip para tipid sa credits)!",
-    "🎬 DIRECT STITCH (NO EXTRA EDIT) + NON-BLOCKING GATE 2.5 + INSTANT (<1s) CANCEL: Pagkatapos ng Flow clips, pwede mong panoorin lahat muna at piliin kung Direct Stitch (0 tapyas sa audio!), Smart Auto-Edit, o Save Raw Clips Only + may Global Single-GPU Editor Lock (iwas 2x sabay na Real-ESRGAN!).",
-    "☑️ MULTI-ERROR CHECKBOX REGEN + ANTI-DEAD-AIR AUDIO GUARD + CHARACTER LOCK RESCUE: Pwede nang mag-check ng sabay-sabay na errors sa Regen Clip (🔇 Mahabang Dead Air + ✂️ Putol na Linya + 🎭 Mali Character + 🔊 Boses + 🖼️ Visual), may Gate 2 audio silence check, at 100% preserved ang Character Identity Lock!",
-    "⚡ SMART STICKY CIRCUIT-BREAKER API FAILOVER + WINDOWS FFMPEG DEADLOCK FIX: Tinatandaan na ang mabilis na healthy Gemini model, zero 2-3 min stalls, tahimik na vision routing, at inayos ang Windows pipe timeout sa mahahabang Re-Edit/Upscale jobs + 3x auto-retry sa License Online Check.",
-    "🔔 IN-DASHBOARD PATCH NOTES & FIXES NOTIFICATION CENTER: Bagong Notification Bell + NEW badge sa taas ng Dashboard para makita agad ng lahat ng testers ang lahat ng bagong dagdag at naayos na bugs!",
-    "🔐 Protected Binary Update (46 native .pyd modules + Layer 2 Online License Guard)"
+    "✨ 🎁 Automatic 3-Day Free Starter Pass (Zero Lock Screen sa Unang Bukas!): Bawat bagong PC ay awtomatikong may 3-Day (72-Hour) Free Starter Pass pagkabukas ng Dashboard para makapag-test agad, at may 1-click Official Beta GC link para sa 100% LIBRENG Extended Beta Key!",
+    "✨ 💬 True In-Office Live Chat (Walang Putol / Walang Text Limit!): Naka-embed na mismo sa loob ng Pixel Office ang chat bar at sumasagot nang direkta sa office canvas ang 8 chibi bots na may full multi-line speech bubbles (zero character/line truncation!).",
+    "✨ 📂 Saved Raw Clips Switcher & 1-Click Resume: Hindi na kailanman mawawala sa Dashboard ang mga na-save na raw MP4 clips kahit mag-FAILED o CANCELLED ang project — pwede mong panoorin, i-Regen, o pindutin ang ▶️ Resume & Tapusin nang hindi nasasayang ang tapos nang clips!",
+    "✨ 🎬 ChatGPT-Grade 5-Part Story Architect & Automated Script Doctor (Bot #1 & #2): Mas matalinong cold-open hook sa 0.0s, 'PERO/KAYA' escalation, malinaw na Off-Camera V.O. vs On-Camera Speaker lock, at auto-fix ng Tagalog typos at passive staring prompts.",
+    "✨ ☑️ 11-Option Multi-Error Regen & Smarter Bot #3 Forensics: Nadagdag ang '🙊 Maling Character Nagsalita / VO Dapat', '⏳ Mahabang Intro Dead Air', '🧍 Nakatulala / Walang Action -> Naghabol', '👄 Imbentong Salita / Gibberish sa Dulo', at '👻 Extra Tao / Mali Prop', kasama ang auto-detection ni Bot #3.",
+    "🛠️ 🎥 Permanent Flow Start Frame Fallback: Kapag nagbago o nawala ang 'Start Frame' chip sa Google Flow Frames mode, kusang lilipat si Bot #4 sa Ingredients / Video mode nang zero crash (hindi na mapuputol sa gitna ang episode!).",
+    "🛠️ 🎭 Private Character Vault Live Photo Preview & Save Fix: Inayos ang '[object Object]' toast error kapag nagse-save ng bagong character sa Vault at may instant thumbnail preview na agad pagka-pili ng reference photos.",
+    "🛠️ 🖼️ Ready Thumbnail & Series Preset Upload Refresh Fix: Inayos ang 'ReferenceError: refresh is not defined' toast pagkatapos mag-upload ng Ready Thumbnail o Series Preset.",
+    "🔐 ClippinAmaze AI Office v3.0.8 Protected Binary Update (46 native .pyd modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.7/patch_v3.0.7_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.7",
-  "sha256": "834412cdd501f3e734df455f0172d46eb520f4ed7398edeaed486e96a63e60d9"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.8/patch_v3.0.8_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.8",
+  "sha256": "4291229ab87ec16c7c7fdb0b510e6fee9f2e17e6d8837c15b7f39039e5173eca"
 }
