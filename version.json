@@ -1,16 +1,18 @@
 {
-  "latest_version": "3.1.1",
-  "released_at": "2026-12-18",
+  "latest_version": "3.1.2",
+  "released_at": "2026-12-19",
   "changelog": [
-    "✨ 🎁 20 Free Preview Clips (Full Uncut Experience · Max 15s/clip): Subukan nang libre ang Claude Animation 2.5D Engine (made by AklatanNiJarvis) gamit lahat ng 50 styles, @amadz / Cloned Voice, at 53-Track Editor Auto-BGM — binibilang lang kapag pumasa sa Gate 2!",
-    "✨ ☕ ₱50 Lifetime Supporter Unlock (Per-Skill · GoTyme / GCash / Maya InstaPay QR): Kapag naubos ang 20/20 free preview clips, mag-donate lang ng ₱50 gamit ang built-in QRPH at i-click ang 🔄 Check Unlock Status para maging Unlimited habambuhay sa PC mo!",
-    "✨ 🎨 3-Way Engine Switcher + 53-Track Studio Editor Auto-BGM Library + Gate 2.5 & Direct Stitch Selector: Tuloy-tuloy na episode background music gamit ang broadcast EBU R128 loudnorm + speech ducking.",
-    "🛠️ 🛡️ Tamper-Resistant Hardware + Cloudflare KV Quota Sync: Ligtas lahat ng nagawang videos kung abutan ng 20/20 limit at puwedeng i-resume 1-click pagkatapos mag-unlock.",
-    "🛠️ 🔄 1-Click `v3.0.9 -> v3.1.1` Self-Extracting Bundle (`claude_anim_bundle.zip`): Awtomatikong ina-unpack ang 2.5D Engine, 53 Studio BGM tracks, local FFmpeg/FFprobe link, at 1-time Playwright Chromium check.",
-    "🛠️ ✂️ Bot #5 Unified Auto-BGM Ownership + UUID & Voice Gate Guards: Eliminated double-BGM overlap, fixed Blueprint UUID seed parsing & multi-beat timing (`n_beats`), and tightened Voice Gate silent-clip checks.",
-    "🔐 ClippinAmaze AI Office v3.1.1 Protected Binary Update (48 native .pyd modules + Layer 2 Online License Guard)"
+    "✨ 🖥️ Bagong 2-Level 100% Offline (0 Credits) Hub: Hiwalay na malinis ang 🖥️ 100% Offline, ⚡ Higgsfield CLI, at 🤖 Google Flow — may malinaw na 2.5D vs 3D badges at strictly isolated preset panel bawat skill (zero UI conflict!).",
+    "✨ 🏛️ Claude Animation V2 (2.5D · Ultra-Fast · MIT): Flat bean-head toon characters sa cel-shaded inked 3D world (~0.16s/frame · iGPU friendly!), Tagalog voiceover, golden-hour bokeh, at diegetic/burn-in subtitles.",
+    "✨ 🧊 Kuwento3D (Full 3D · MIT): Real 3D rigged Mixamo characters + Railway Valley & Desert Horseback Chase sets + synced one-word Tagalog captions (Windows D3D11 GPU + SwiftShader fallback).",
+    "✨ 🎁 Per-Skill Independent 20 Free Clips (Max 15s) + All-Access ₱50 Unlock: Bawat offline skill ay may sariling 20 free clips × 15s preview — isang ₱50 unlock = Unlimited ALL-ACCESS sa lahat ng offline skills!",
+    "✨ ℹ️ Credits & Third-Party MIT Licenses Modal: Clean attribution para sa AklatanNiJarvis, mromidev/claude-animated-shorts (MIT), at thuann-vn/claude-3d-animated-shorts (MIT · KayKit CC0 props) — zero third-party reference MP4s bundled.",
+    "🛠️ 🟢 KeyGen Online/Offline Status & Cloudflare Free KV Quota Fix: Na-throttle ang `seen:*` KV writes (10 mins) at background client sync (3 mins) para hindi maubos ang free 1,000 KV writes/day limit at hindi ma-stuck sa OFFLINE ang mga totoong active users!",
+    "🛠️ 🔄 1-Click Self-Extracting Offline Bundles (`claude_anim_v2_bundle.zip` & `kuwento_3d_bundle.zip`): Awtomatikong ina-unpack sa client PCs ang dalawang bagong MIT engines.",
+    "🛠️ 🔧 Kuwento3D Runner Path Fix & V2 Loopback HTTP Server Fix: Solid Windows compatibility sa kahit anong folder o GPU/iGPU.",
+    "🔐 ClippinAmaze AI Office v3.1.2 Protected Binary Update (52 native .pyd modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.1.1/patch_v3.1.1_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.1.1",
-  "sha256": "6b667841d3da29931888a6c4870107763899f58c62fa25fa89f9278ec31e439f"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.1.2/patch_v3.1.2_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.1.2",
+  "sha256": "b3a1c88bf673e1292921a9806cc5b4da601ee08b90425f91dfaf66ead4f1d0c4"
 }
