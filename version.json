@@ -1,16 +1,16 @@
 {
-  "latest_version": "3.0.9",
-  "released_at": "2026-12-17",
+  "latest_version": "3.1.1",
+  "released_at": "2026-12-18",
   "changelog": [
-    "✨ 🛡️ Safe Non-JSON Error Toast Parser: Hindi na kailanman lalabas ang nakakalitong 'Unexpected token I, Internal S... is not valid JSON' error sa Dashboard.",
-    "✨ 🔐 Windows File-Lock Safe Regen Unlink: Ligtas na natatanggal ang sablay na clip kahit bukas pa ang video preview sa browser (walang WinError 32 lock!).",
-    "✨ 🎥 Resilient Flow Entry JS-Click Fallback: May automatic overlay-dismiss + JS-click fallback na si Bot #4 kapag mabagal mag-load ang Google Flow Projects button.",
-    "🛠️ 🔁 Regen Clip HTTP 500 Fix (`_REEDIT_JOBS` NameError): Inayos ang crash sa `/api/job/regen-clip` matapos mag-delete/update ng clip — ngayon ay 100% malinis ang green confirmation toast at automatic nagsi-start si Bot #4 kahit naka-stop ang worker!",
-    "🛠️ 🔄 Auto-Restart Server (`sys` NameError) & Watermark / Office Chat Settings Commands (`update_bot_config_toml`) Fix: Gumagana na nang 100% ang 1-click Auto-Restart Server pagkatapos ng GitHub patch, ang Watermark upload/clear, at ang Chat commands para sa Direct Stitch / Headless Mode.",
-    "🛠️ 🎥 Flow New-Project Button Click Timeout Guard: May automatic JS-click fallback at overlay-dismiss retry na si Bot #4 kapag mabagal mag-load ang Google Flow Projects grid.",
-    "🔐 ClippinAmaze AI Office v3.0.9 Protected Binary Update (46 native .pyd modules + Layer 2 Online License Guard)"
+    "✨ 🎁 20 Free Preview Clips (Full Uncut Experience · Max 15s/clip): Subukan nang libre ang Claude Animation 2.5D Engine (made by AklatanNiJarvis) gamit lahat ng 50 styles, @amadz / Cloned Voice, at 53-Track Editor Auto-BGM — binibilang lang kapag pumasa sa Gate 2!",
+    "✨ ☕ ₱50 Lifetime Supporter Unlock (Per-Skill · GoTyme / GCash / Maya InstaPay QR): Kapag naubos ang 20/20 free preview clips, mag-donate lang ng ₱50 gamit ang built-in QRPH at i-click ang 🔄 Check Unlock Status para maging Unlimited habambuhay sa PC mo!",
+    "✨ 🎨 3-Way Engine Switcher + 53-Track Studio Editor Auto-BGM Library + Gate 2.5 & Direct Stitch Selector: Tuloy-tuloy na episode background music gamit ang broadcast EBU R128 loudnorm + speech ducking.",
+    "🛠️ 🛡️ Tamper-Resistant Hardware + Cloudflare KV Quota Sync: Ligtas lahat ng nagawang videos kung abutan ng 20/20 limit at puwedeng i-resume 1-click pagkatapos mag-unlock.",
+    "🛠️ 🔄 1-Click `v3.0.9 -> v3.1.1` Self-Extracting Bundle (`claude_anim_bundle.zip`): Awtomatikong ina-unpack ang 2.5D Engine, 53 Studio BGM tracks, local FFmpeg/FFprobe link, at 1-time Playwright Chromium check.",
+    "🛠️ ✂️ Bot #5 Unified Auto-BGM Ownership + UUID & Voice Gate Guards: Eliminated double-BGM overlap, fixed Blueprint UUID seed parsing & multi-beat timing (`n_beats`), and tightened Voice Gate silent-clip checks.",
+    "🔐 ClippinAmaze AI Office v3.1.1 Protected Binary Update (48 native .pyd modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.0.9/patch_v3.0.9_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.0.9",
-  "sha256": "493c3fc97cfc6c0424f61121c67f0a92d65194ff84f99624fe1457ddc9b1002b"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.1.1/patch_v3.1.1_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.1.1",
+  "sha256": "6b667841d3da29931888a6c4870107763899f58c62fa25fa89f9278ec31e439f"
 }
