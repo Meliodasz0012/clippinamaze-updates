@@ -1,18 +1,18 @@
 {
-  "latest_version": "3.1.2",
-  "released_at": "2026-12-19",
+  "latest_version": "3.4.0",
+  "released_at": "2026-12-23",
   "changelog": [
-    "✨ 🖥️ Bagong 2-Level 100% Offline (0 Credits) Hub: Hiwalay na malinis ang 🖥️ 100% Offline, ⚡ Higgsfield CLI, at 🤖 Google Flow — may malinaw na 2.5D vs 3D badges at strictly isolated preset panel bawat skill (zero UI conflict!).",
-    "✨ 🏛️ Claude Animation V2 (2.5D · Ultra-Fast · MIT): Flat bean-head toon characters sa cel-shaded inked 3D world (~0.16s/frame · iGPU friendly!), Tagalog voiceover, golden-hour bokeh, at diegetic/burn-in subtitles.",
-    "✨ 🧊 Kuwento3D (Full 3D · MIT): Real 3D rigged Mixamo characters + Railway Valley & Desert Horseback Chase sets + synced one-word Tagalog captions (Windows D3D11 GPU + SwiftShader fallback).",
-    "✨ 🎁 Per-Skill Independent 20 Free Clips (Max 15s) + All-Access ₱50 Unlock: Bawat offline skill ay may sariling 20 free clips × 15s preview — isang ₱50 unlock = Unlimited ALL-ACCESS sa lahat ng offline skills!",
-    "✨ ℹ️ Credits & Third-Party MIT Licenses Modal: Clean attribution para sa AklatanNiJarvis, mromidev/claude-animated-shorts (MIT), at thuann-vn/claude-3d-animated-shorts (MIT · KayKit CC0 props) — zero third-party reference MP4s bundled.",
-    "🛠️ 🟢 KeyGen Online/Offline Status & Cloudflare Free KV Quota Fix: Na-throttle ang `seen:*` KV writes (10 mins) at background client sync (3 mins) para hindi maubos ang free 1,000 KV writes/day limit at hindi ma-stuck sa OFFLINE ang mga totoong active users!",
-    "🛠️ 🔄 1-Click Self-Extracting Offline Bundles (`claude_anim_v2_bundle.zip` & `kuwento_3d_bundle.zip`): Awtomatikong ina-unpack sa client PCs ang dalawang bagong MIT engines.",
-    "🛠️ 🔧 Kuwento3D Runner Path Fix & V2 Loopback HTTP Server Fix: Solid Windows compatibility sa kahit anong folder o GPU/iGPU.",
-    "🔐 ClippinAmaze AI Office v3.1.2 Protected Binary Update (52 native .pyd modules + Layer 2 Online License Guard)"
+    "✨ 🌍 GitHub-Powered Zero-KV Community Shared Offline Vault Sync (`Meliodasz0012/clippinamaze-updates`): 1-click **Sync from GitHub** para makuha ng lahat ng testers ang lumalaking shared library ng 3D Worlds, Sculpted 3D Props, Motifs, at Skill Rules — 0 Cloudflare KV writes, 100% pure structural JSON, at may 1-click Export/Submit + Owner Master Bundle Builder!",
+    "✨ 🎁 50 Free Preview Clips Bawat Own Offline Skill + Tester Request Button & Bonus Code Redemption: Tinaasan mula 20 → **50 Free Clips** bawat isa sa 3 sariling offline skills, may **🎁 Request More Free Clips** button ang testers na may custom clip count + **🎟️ Redeem Bonus Code** box!",
+    "✨ 👑 Owner Custom Free Clips Manager sa Dashboard: Pwedeng magdagdag si Owner ng **kahit anong custom number** ng free clips locally o mag-generate ng tamper-proof HMAC-signed **`CACLIP1...` Bonus Clips Code** (device-bound o `*`, 0 Cloudflare KV writes!) para sa sinumang tester!",
+    "✨ ☕ Updated ₱100 Supporter All-Access Unlock: Isang ₱100 lifetime unlock para sa Unlimited + 25s/clip sa lahat ng 3 sariling 100% Offline Skills!",
+    "🛠️ 🧹 Streamlined Offline Studio Hub (3 Own Original Skills Only): Tinanggal sa active UI ang 3rd-party legacy skills (`Claude Animation`, `Claude Animation V2`, `Kuwento3D`) at nakatutok na lang sa ating 3 sariling flagship offline skills (`🚪 ClippinAmaze Diorama 3D`, `✨ ClippinAmaze 2.5D/3D Studio`, `📊 Explainer Video HyperFrames`) — may automatic migration pa rin para sa lumang configs!",
+    "🛠️ 🖼️ Broken Thumbnail `<img>` Permanent Fix sa Bot #7/#8 Completion Banner: Hindi na makakapasok ang ghost/test records (tulad ng `Auto Heal Test`) sa live `state/last_completed_report.json`, auto-verified sa `OUTPUT_DIR` ang bawat video/thumbnail file, at may malinis na fallback icon kung nabura ang thumbnail!",
+    "🛠️ 🛡️ Zero-KV Quota Protection: Parehong GitHub Community Vault Sync at Owner Bonus Clips Codes ay 100% zero Cloudflare KV writes kaya hindi kailanman mauubos ang free-tier KV limit kahit dumami ang beta testers!",
+    "🛠️ ⚙️ Consistent Cross-Engine Picker Sync: Lahat ng Settings, Story Builder, Gate 1 Review, Blueprint Import, at Queue Engine selectors ay naka-align na sa 3 sariling offline skills + Google Flow + Higgsfield CLI!",
+    "🔐 ClippinAmaze AI Office v3.4.0 Protected Binary Update (64 native .pyd modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.1.2/patch_v3.1.2_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.1.2",
-  "sha256": "b3a1c88bf673e1292921a9806cc5b4da601ee08b90425f91dfaf66ead4f1d0c4"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.4.0/patch_v3.4.0_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.4.0",
+  "sha256": "8740c79344875127672951b8647015825411bdd7393a6164eba1d1d8cf89d8c9"
 }

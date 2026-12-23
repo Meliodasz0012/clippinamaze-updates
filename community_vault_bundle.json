@@ -1,0 +1,1667 @@
+{
+  "schema_version": 1,
+  "app_version": "3.4.0",
+  "repo": "Meliodasz0012/clippinamaze-updates",
+  "generated_at": "2026-12-23T06:25:32.926169+00:00",
+  "contributor": "ClippinAmaze-Owner",
+  "counts": {
+    "worlds_3d": 4,
+    "props": 24,
+    "motifs": 0,
+    "skill_rules": 15
+  },
+  "worlds_3d": [
+    {
+      "slug": "courtroom_trial_hall",
+      "title": "Courtroom Trial Hall",
+      "shell": "room",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#1c130d",
+        "fogHex": "#261a12",
+        "fogDensity": 0.042,
+        "floorHex": "#7c4a27",
+        "wallHex": "#e7d4b5",
+        "wainscotHex": "#5c3419",
+        "ceilHex": "#d6be9a",
+        "ambientHex": "#ffedd5",
+        "keyLightHex": "#fde68a"
+      },
+      "structures": [
+        {
+          "shape": "box",
+          "size": [
+            2.8,
+            1.25,
+            0.95
+          ],
+          "pos": [
+            0.0,
+            0.63,
+            -4.4
+          ],
+          "rotY": 0.0,
+          "color": "#5c2d16",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "table_set",
+          "size": [
+            1.5,
+            0.78,
+            0.75
+          ],
+          "pos": [
+            -1.45,
+            0.39,
+            -2.1
+          ],
+          "rotY": 0.0,
+          "color": "#78350f",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "table_set",
+          "size": [
+            1.5,
+            0.78,
+            0.75
+          ],
+          "pos": [
+            1.45,
+            0.39,
+            -2.1
+          ],
+          "rotY": 0.0,
+          "color": "#78350f",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.42,
+            3.7,
+            0.42
+          ],
+          "pos": [
+            2.6,
+            1.85,
+            -5.2
+          ],
+          "rotY": 0.0,
+          "color": "#784421",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        }
+      ],
+      "tags": [
+        "courtroom",
+        "trial",
+        "hall"
+      ],
+      "source": "procedural_3d_architect",
+      "updated_at": "2026-12-23T00:06:04.979223+00:00"
+    },
+    {
+      "slug": "cozy_cafe_diner",
+      "title": "Cozy Cafe Diner",
+      "shell": "room",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#1f140e",
+        "fogHex": "#291a12",
+        "fogDensity": 0.045,
+        "floorHex": "#6b3f23",
+        "wallHex": "#d97706",
+        "wainscotHex": "#451a03",
+        "ceilHex": "#78350f",
+        "ambientHex": "#fed7aa",
+        "keyLightHex": "#fde68a"
+      },
+      "structures": [
+        {
+          "shape": "box",
+          "size": [
+            3.6,
+            1.05,
+            0.78
+          ],
+          "pos": [
+            0.0,
+            0.53,
+            -4.1
+          ],
+          "rotY": 0.0,
+          "color": "#451a03",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "table_set",
+          "size": [
+            1.15,
+            0.76,
+            0.85
+          ],
+          "pos": [
+            1.35,
+            0.38,
+            -1.95
+          ],
+          "rotY": 0.0,
+          "color": "#78350f",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "window_grid",
+          "size": [
+            2.6,
+            1.55,
+            0.12
+          ],
+          "pos": [
+            -1.4,
+            2.1,
+            -7.1
+          ],
+          "rotY": 0.0,
+          "color": "#1e293b",
+          "emissive": "#fbbf24",
+          "emissiveIntensity": 0.55
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.28,
+            0.28,
+            0.28
+          ],
+          "pos": [
+            0.0,
+            3.25,
+            -2.0
+          ],
+          "rotY": 0.0,
+          "color": "#fef08a",
+          "emissive": "#f59e0b",
+          "emissiveIntensity": 0.85
+        }
+      ],
+      "tags": [
+        "cozy",
+        "cafe",
+        "diner"
+      ],
+      "source": "procedural_3d_architect",
+      "updated_at": "2026-12-23T01:12:13.892043+00:00"
+    },
+    {
+      "slug": "submarine_sonar_room",
+      "title": "Submarine Sonar Room",
+      "shell": "room",
+      "isIndoorWarm": false,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#07131f",
+        "fogHex": "#0b1d2e",
+        "fogDensity": 0.052,
+        "floorHex": "#263545",
+        "wallHex": "#1e2c3a",
+        "wainscotHex": "#121c26",
+        "ceilHex": "#17222e",
+        "ambientHex": "#7dd3fc",
+        "keyLightHex": "#bae6fd"
+      },
+      "structures": [
+        {
+          "shape": "screen",
+          "size": [
+            1.7,
+            1.05,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            2.05,
+            -6.9
+          ],
+          "rotY": 0.0,
+          "color": "#0f172a",
+          "emissive": "#10b981",
+          "emissiveIntensity": 0.85
+        },
+        {
+          "shape": "screen",
+          "size": [
+            0.95,
+            0.72,
+            0.08
+          ],
+          "pos": [
+            -1.85,
+            1.95,
+            -6.8
+          ],
+          "rotY": 0.0,
+          "color": "#0f172a",
+          "emissive": "#0ea5e9",
+          "emissiveIntensity": 0.75
+        },
+        {
+          "shape": "torus",
+          "size": [
+            1.05,
+            1.05,
+            0.18
+          ],
+          "pos": [
+            1.85,
+            2.0,
+            -6.85
+          ],
+          "rotY": 0.0,
+          "color": "#b45309",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "table_set",
+          "size": [
+            2.2,
+            0.88,
+            0.85
+          ],
+          "pos": [
+            0.0,
+            0.44,
+            -2.6
+          ],
+          "rotY": 0.0,
+          "color": "#334155",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.35,
+            3.6,
+            0.35
+          ],
+          "pos": [
+            2.6,
+            1.8,
+            -3.5
+          ],
+          "rotY": 0.0,
+          "color": "#475569",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.24,
+            0.24,
+            0.24
+          ],
+          "pos": [
+            0.0,
+            3.45,
+            -2.2
+          ],
+          "rotY": 0.0,
+          "color": "#ef4444",
+          "emissive": "#dc2626",
+          "emissiveIntensity": 0.9
+        }
+      ],
+      "tags": [
+        "submarine",
+        "sonar",
+        "room"
+      ],
+      "source": "procedural_3d_architect",
+      "updated_at": "2026-12-23T00:06:04.966658+00:00"
+    },
+    {
+      "slug": "subway_commuter_car",
+      "title": "Subway Commuter Car",
+      "shell": "corridor",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#0b1120",
+        "fogHex": "#111827",
+        "fogDensity": 0.044,
+        "floorHex": "#475569",
+        "wallHex": "#e2e8f0",
+        "wainscotHex": "#1d4ed8",
+        "ceilHex": "#cbd5e1",
+        "ambientHex": "#f1f5f9",
+        "keyLightHex": "#fef3c7"
+      },
+      "structures": [
+        {
+          "shape": "bench_row",
+          "size": [
+            0.72,
+            0.52,
+            6.5
+          ],
+          "pos": [
+            -2.15,
+            0.26,
+            -3.4
+          ],
+          "rotY": 0.0,
+          "color": "#2563eb",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "bench_row",
+          "size": [
+            0.72,
+            0.52,
+            6.5
+          ],
+          "pos": [
+            2.15,
+            0.26,
+            -3.4
+          ],
+          "rotY": 0.0,
+          "color": "#2563eb",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.08,
+            3.4,
+            0.08
+          ],
+          "pos": [
+            1.35,
+            1.7,
+            -2.2
+          ],
+          "rotY": 0.0,
+          "color": "#cbd5e1",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.08,
+            3.4,
+            0.08
+          ],
+          "pos": [
+            1.35,
+            1.7,
+            -4.8
+          ],
+          "rotY": 0.0,
+          "color": "#cbd5e1",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "window_grid",
+          "size": [
+            2.4,
+            1.25,
+            0.12
+          ],
+          "pos": [
+            0.0,
+            2.05,
+            -7.2
+          ],
+          "rotY": 0.0,
+          "color": "#0f172a",
+          "emissive": "#38bdf8",
+          "emissiveIntensity": 0.35
+        }
+      ],
+      "tags": [
+        "subway",
+        "commuter",
+        "car"
+      ],
+      "source": "procedural_3d_architect",
+      "updated_at": "2026-12-23T00:06:04.966658+00:00"
+    }
+  ],
+  "props": [
+    {
+      "slug": "coffee_tray",
+      "kind": "composite",
+      "label": "Coffee Tray",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "coffee",
+        "coffee_tray",
+        "cups",
+        "tray"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.25,
+            0.05,
+            0.15
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#5c4033",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T02:07:44.142305+00:00"
+    },
+    {
+      "slug": "crescent_moon_necklace",
+      "kind": "composite",
+      "label": "Crescent Moon Necklace",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "crescent",
+        "crescent_moon_necklace",
+        "jewelry",
+        "moon",
+        "necklace",
+        "silver"
+      ],
+      "parts": [
+        {
+          "shape": "torus",
+          "size": [
+            0.08,
+            0.08,
+            0.02
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#c0c0c0",
+          "emissive": false
+        },
+        {
+          "shape": "cone",
+          "size": [
+            0.03,
+            0.05,
+            0.02
+          ],
+          "pos": [
+            0.02,
+            -0.03,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e0e0e0",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T02:41:49.631055+00:00"
+    },
+    {
+      "slug": "dona_paz_manifest",
+      "kind": "composite",
+      "label": "Dona Paz Manifest",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "archive",
+        "dona",
+        "dona_paz_manifest",
+        "ledger",
+        "manifest",
+        "maritime",
+        "paz"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.4,
+            0.05,
+            0.6
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f5f5dc",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.05,
+            0.06,
+            0.6
+          ],
+          "pos": [
+            -0.2,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#8b0000",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-22T02:16:42.400371+00:00"
+    },
+    {
+      "slug": "gold_terminal_link",
+      "kind": "composite",
+      "label": "Gold Terminal Link",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "clasp",
+        "gold",
+        "gold_terminal_link",
+        "link",
+        "ornament",
+        "terminal"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.15,
+            0.2,
+            0.15
+          ],
+          "pos": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#dca130",
+          "emissive": false
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f1b73e",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T04:10:11.190334+00:00"
+    },
+    {
+      "slug": "granulated_gold_bead",
+      "kind": "composite",
+      "label": "Granulated Gold Bead",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "bead",
+        "gold",
+        "granulated",
+        "granulated_gold_bead",
+        "granulation"
+      ],
+      "parts": [
+        {
+          "shape": "sphere",
+          "size": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "pos": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e0a634",
+          "emissive": false
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "pos": [
+            0.08,
+            0.15,
+            0.08
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#fcd764",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T04:14:57.552944+00:00"
+    },
+    {
+      "slug": "handwritten_note",
+      "kind": "composite",
+      "label": "Handwritten Note",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "handwritten",
+        "handwritten_note",
+        "note",
+        "paper",
+        "sticky_note"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.08,
+            0.08,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#fef08a",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T02:32:30.162896+00:00"
+    },
+    {
+      "slug": "kamagi_chain",
+      "kind": "composite",
+      "label": "Kamagi Chain",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "artifact",
+        "chain",
+        "filipino",
+        "gold",
+        "kamagi",
+        "kamagi_chain"
+      ],
+      "parts": [
+        {
+          "shape": "torus",
+          "size": [
+            0.2,
+            0.2,
+            0.02
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffd700",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T18:57:00.602586+00:00"
+    },
+    {
+      "slug": "kamagi_necklace",
+      "kind": "composite",
+      "label": "Kamagi Necklace",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "gold",
+        "kamagi",
+        "kamagi_necklace",
+        "necklace"
+      ],
+      "parts": [
+        {
+          "shape": "torus",
+          "size": [
+            0.5,
+            0.5,
+            0.08
+          ],
+          "pos": [
+            0.0,
+            0.15,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#eab542",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T04:15:50.657563+00:00"
+    },
+    {
+      "slug": "kinnari_gold",
+      "kind": "composite",
+      "label": "Kinnari Gold",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "gold",
+        "kinnari",
+        "kinnari_gold",
+        "mythology",
+        "statue"
+      ],
+      "parts": [
+        {
+          "shape": "sphere",
+          "size": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "pos": [
+            0.0,
+            0.3,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffd700",
+          "emissive": false
+        },
+        {
+          "shape": "cone",
+          "size": [
+            0.3,
+            0.5,
+            0.3
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffd700",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T19:01:19.208124+00:00"
+    },
+    {
+      "slug": "kinnari_vessel",
+      "kind": "composite",
+      "label": "Kinnari Vessel",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "gold",
+        "kinnari",
+        "kinnari_vessel",
+        "statue",
+        "vessel"
+      ],
+      "parts": [
+        {
+          "shape": "sphere",
+          "size": [
+            0.3,
+            0.3,
+            0.35
+          ],
+          "pos": [
+            0.0,
+            0.25,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e0a634",
+          "emissive": false
+        },
+        {
+          "shape": "cone",
+          "size": [
+            0.2,
+            0.3,
+            0.2
+          ],
+          "pos": [
+            0.0,
+            0.45,
+            0.1
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f1b73e",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T04:16:48.755743+00:00"
+    },
+    {
+      "slug": "manifest_1987",
+      "kind": "composite",
+      "label": "Manifest 1987",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "1987",
+        "document",
+        "historical",
+        "manifest",
+        "manifest_1987",
+        "paper"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.2,
+            0.01,
+            0.3
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#fdf5e6",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-22T07:04:37.690574+00:00"
+    },
+    {
+      "slug": "maritime_trade_ceramics",
+      "kind": "composite",
+      "label": "Maritime Trade Ceramics",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "ceramics",
+        "maritime",
+        "maritime_trade_ceramics",
+        "pottery",
+        "trade"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.25,
+            0.35,
+            0.25
+          ],
+          "pos": [
+            0.0,
+            0.17,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#a8c0ba",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T04:17:57.166053+00:00"
+    },
+    {
+      "slug": "matte_black_underbone",
+      "kind": "composite",
+      "label": "Matte Black Underbone",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "black",
+        "matte",
+        "matte_black_underbone",
+        "motorcycle",
+        "underbone"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.2,
+            0.8,
+            0.4
+          ],
+          "pos": [
+            0.0,
+            0.4,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#1a1a1a",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T19:05:39.974349+00:00"
+    },
+    {
+      "slug": "megaphone",
+      "kind": "composite",
+      "label": "Megaphone",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "audio",
+        "device",
+        "megaphone"
+      ],
+      "parts": [
+        {
+          "shape": "cone",
+          "size": [
+            0.2,
+            0.2,
+            0.3
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ff0000",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            0.1,
+            0.05
+          ],
+          "pos": [
+            0.0,
+            -0.1,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#333333",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-22T07:56:10.579680+00:00"
+    },
+    {
+      "slug": "museum_display",
+      "kind": "composite",
+      "label": "Museum Display",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "display",
+        "exhibit",
+        "glass",
+        "museum",
+        "museum_display"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffffff",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "pos": [
+            0.0,
+            0.9,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#aaddff",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T19:03:26.997661+00:00"
+    },
+    {
+      "slug": "presidential_plaque",
+      "kind": "composite",
+      "label": "Presidential Plaque",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "award",
+        "plaque",
+        "presidential",
+        "presidential_plaque",
+        "wood"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.35,
+            0.45,
+            0.04
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#4a2511",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.28,
+            0.38,
+            0.02
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.02
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#d4af37",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.12,
+            0.12,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.08,
+            0.03
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#0038a8",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-22T23:20:19.955456+00:00"
+    },
+    {
+      "slug": "ship_model",
+      "kind": "composite",
+      "label": "Ship Model",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "miniature",
+        "model",
+        "ship",
+        "ship_model",
+        "vessel"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.3,
+            0.1,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#8b4513",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.01,
+            0.2,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffffff",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-22T07:54:16.362719+00:00"
+    },
+    {
+      "slug": "silver_crescent_moon_necklace",
+      "kind": "composite",
+      "label": "Silver Crescent Moon Necklace",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "crescent",
+        "jewelry",
+        "moon",
+        "necklace",
+        "pendant",
+        "silver",
+        "silver_crescent_moon_necklace"
+      ],
+      "parts": [
+        {
+          "shape": "torus",
+          "size": [
+            0.06,
+            0.06,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#d1d5db",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T02:27:58.178121+00:00"
+    },
+    {
+      "slug": "surigao_gold_chain",
+      "kind": "composite",
+      "label": "Surigao Gold Chain",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "artifact",
+        "chain",
+        "gold",
+        "surigao",
+        "surigao_gold_chain"
+      ],
+      "parts": [
+        {
+          "shape": "torus",
+          "size": [
+            0.4,
+            0.4,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            0.2,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e5a93b",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.3,
+            0.1,
+            0.3
+          ],
+          "pos": [
+            0.0,
+            0.05,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#c48a28",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T04:08:34.456447+00:00"
+    },
+    {
+      "slug": "surigao_tribute_plaque",
+      "kind": "composite",
+      "label": "Surigao Tribute Plaque",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "gold",
+        "museum",
+        "plaque",
+        "surigao",
+        "surigao_tribute_plaque",
+        "tribute"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.4,
+            0.3,
+            0.05
+          ],
+          "pos": [
+            0.0,
+            0.2,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#1f1f1f",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.35,
+            0.25,
+            0.02
+          ],
+          "pos": [
+            0.0,
+            0.2,
+            0.03
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#d4af37",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T04:21:32.577753+00:00"
+    },
+    {
+      "slug": "trophy",
+      "kind": "composite",
+      "label": "Trophy",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "award",
+        "gold",
+        "trophy"
+      ],
+      "parts": [
+        {
+          "shape": "cone",
+          "size": [
+            0.1,
+            0.2,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffd700",
+          "emissive": false
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "pos": [
+            0.0,
+            0.15,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffd700",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-22T07:56:10.603689+00:00"
+    },
+    {
+      "slug": "two_7_eleven_paper_coffee_cups",
+      "kind": "composite",
+      "label": "Two 7 Eleven Paper Coffee Cups",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "coffee",
+        "cups",
+        "eleven",
+        "paper",
+        "paper_cup",
+        "two",
+        "two_7_eleven_paper_coffee_cups"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.12,
+            0.08
+          ],
+          "pos": [
+            -0.05,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e6e6e6",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.12,
+            0.08
+          ],
+          "pos": [
+            0.05,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e6e6e6",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T02:13:11.624618+00:00"
+    },
+    {
+      "slug": "vintage_bulldozer",
+      "kind": "composite",
+      "label": "Vintage Bulldozer",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "bulldozer",
+        "construction",
+        "heavy_machinery",
+        "vintage",
+        "vintage_bulldozer",
+        "yellow"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            2.0,
+            1.5,
+            1.5
+          ],
+          "pos": [
+            0.0,
+            0.75,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#eebb00",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T18:59:02.452063+00:00"
+    },
+    {
+      "slug": "woven_gold_sash_belt",
+      "kind": "composite",
+      "label": "Woven Gold Sash Belt",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "belt",
+        "gold",
+        "sash",
+        "upavita",
+        "woven",
+        "woven_gold_sash_belt"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.8,
+            0.15,
+            0.04
+          ],
+          "pos": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#dab03a",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-21T04:19:06.025846+00:00"
+    }
+  ],
+  "motifs": [],
+  "skill_rules": {
+    "clippin_diorama": [
+      "Always verify 3D prop assets load detailed models instead of fallback geometric primitives.",
+      "Ensure key story props like coffee cups or trays are explicitly rendered in character hands.",
+      "Always explicitly render key props mentioned in audio narration.",
+      "Ensure environment assets match the primary narrative location context.",
+      "Match diorama environment directly to historical event locations rather than defaulting to generic interior rooms.",
+      "Ensure diorama scene generation strictly matches narrative crisis settings like fires instead of falling back to default room interiors.",
+      "Ensure prompt environment tags override default indoor sets when dramatic exterior events like house fires are narrated"
+    ],
+    "clippin_stickman": [
+      "Always pair historical name-drops with specific archive-style cards to maintain viewer engagement.",
+      "Always prioritize maritime assets for 'pantalan' or port locations to avoid airport confusion.",
+      "Match environment assets to the specific historical or geographic context of the script.",
+      "Ensure background assets align with maritime topics instead of generic office walls.",
+      "Ensure character models match specific narrative roles like 'teacher' or 'child' when explicitly mentioned.",
+      "Ensure environment assets match historical setting mentioned in narration."
+    ],
+    "hyperframes": [
+      "Prioritize specific historical reference images or maps over generic icons when the narration mentions specific dates, names, or locations like 'Berlin 1938'.",
+      "When narration specifies a historical date and location (e.g., 1938 Berlin), the visual center must be a realistic or archival reference image, not a generic icon."
+    ]
+  }
+}
