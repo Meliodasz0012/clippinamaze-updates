@@ -1,18 +1,16 @@
 {
-  "latest_version": "3.4.0",
-  "released_at": "2026-12-23",
+  "latest_version": "5.2.0",
+  "released_at": "2026-12-24",
   "changelog": [
-    "✨ 🌍 GitHub-Powered Zero-KV Community Shared Offline Vault Sync (`Meliodasz0012/clippinamaze-updates`): 1-click **Sync from GitHub** para makuha ng lahat ng testers ang lumalaking shared library ng 3D Worlds, Sculpted 3D Props, Motifs, at Skill Rules — 0 Cloudflare KV writes, 100% pure structural JSON, at may 1-click Export/Submit + Owner Master Bundle Builder!",
-    "✨ 🎁 50 Free Preview Clips Bawat Own Offline Skill + Tester Request Button & Bonus Code Redemption: Tinaasan mula 20 → **50 Free Clips** bawat isa sa 3 sariling offline skills, may **🎁 Request More Free Clips** button ang testers na may custom clip count + **🎟️ Redeem Bonus Code** box!",
-    "✨ 👑 Owner Custom Free Clips Manager sa Dashboard: Pwedeng magdagdag si Owner ng **kahit anong custom number** ng free clips locally o mag-generate ng tamper-proof HMAC-signed **`CACLIP1...` Bonus Clips Code** (device-bound o `*`, 0 Cloudflare KV writes!) para sa sinumang tester!",
-    "✨ ☕ Updated ₱100 Supporter All-Access Unlock: Isang ₱100 lifetime unlock para sa Unlimited + 25s/clip sa lahat ng 3 sariling 100% Offline Skills!",
-    "🛠️ 🧹 Streamlined Offline Studio Hub (3 Own Original Skills Only): Tinanggal sa active UI ang 3rd-party legacy skills (`Claude Animation`, `Claude Animation V2`, `Kuwento3D`) at nakatutok na lang sa ating 3 sariling flagship offline skills (`🚪 ClippinAmaze Diorama 3D`, `✨ ClippinAmaze 2.5D/3D Studio`, `📊 Explainer Video HyperFrames`) — may automatic migration pa rin para sa lumang configs!",
-    "🛠️ 🖼️ Broken Thumbnail `<img>` Permanent Fix sa Bot #7/#8 Completion Banner: Hindi na makakapasok ang ghost/test records (tulad ng `Auto Heal Test`) sa live `state/last_completed_report.json`, auto-verified sa `OUTPUT_DIR` ang bawat video/thumbnail file, at may malinis na fallback icon kung nabura ang thumbnail!",
-    "🛠️ 🛡️ Zero-KV Quota Protection: Parehong GitHub Community Vault Sync at Owner Bonus Clips Codes ay 100% zero Cloudflare KV writes kaya hindi kailanman mauubos ang free-tier KV limit kahit dumami ang beta testers!",
-    "🛠️ ⚙️ Consistent Cross-Engine Picker Sync: Lahat ng Settings, Story Builder, Gate 1 Review, Blueprint Import, at Queue Engine selectors ay naka-align na sa 3 sariling offline skills + Google Flow + Higgsfield CLI!",
-    "🔐 ClippinAmaze AI Office v3.4.0 Protected Binary Update (64 native .pyd modules + Layer 2 Online License Guard)"
+    "✨ 🎯 Gate 1 High-Visibility Active Engine Pill Bar & 1-Click Switcher (`bot/dashboard.py`): May malinaw nang `🎯 ACTIVE ENGINE` banner at 1-click toggle pills (`🧸 Clay3D` | `🚪 Diorama 3D` | `✨ 2.5D Studio` | `📊 Explainer` | `⚡ Higgsfield` | `🤖 Flow`) direkta sa Gate 1 bago mag-Approve — may automatic 2-way sync ng Style Preset at MIDI/MP3 BGM options para hindi na kailanman magkamali ng engine!",
+    "✨ 🎨 Dual-Pass Full-Screen Soft-Focus SVG World Plates + Full Cross-Skill Parity (`engines/clippin_diorama_3d/engine/index.html`, `CharacterStyles.js`, `Stickman25DRig.js`, `clippin_diorama_engine.py`, `clippin_stickman_engine.py`): Nire-render na sa transparent Pass-1/Pass-2 pipeline ang 0-credit AI SVG World Plates sa Diorama 3D (hindi na natatakpan ng blue office wall!), may wearable studio `headphones` na sa LAHAT ng 3 animation skills, may `turn_around_back` sa Diorama 3D, at naka-wire na ang `Stage B` deterministic pre-render pixel QA gate sa Clay3D, Diorama 3D, at 2.5D Studio!",
+    "✨ 🛡️ Global Threat/Suspense Anti-Smile Emotion Guard (`bot/offline_pillar_chassis.py`): Awtomatikong pinipigilan ang nakangiti o kalmadong mukha sa mga threat, horror, stalking, o heartbreak beats across ALL offline animation skills!",
+    "🛠️ 🔇 Fixed Spoken `'Sabi ng Narrator,'` / `'Narrator:'` Meta-Leak (`bot/offline_render_common.py`, `bot/story_builder.py`): Awtomatikong nililinis ng `strip_narrator_meta_leaks()` ang anumang spoken narrator meta-prefix bago ang TTS & subtitles sa LAHAT ng 4 offline skills pati imported scripts!",
+    "🛠️ 🖼️ Fixed Clipped Polaroid Captions Across Both 3D & 2.5D (`DioramaWorlds3D.js`, `PropFactory25D.js`): Pinalitan ng clean 2-line centered auto-wrap + dynamic font fit ang dating 32-char hard cut kaya buo at nababasa hanggang huling letra ang mahahabang Polaroid captions!",
+    "🛠️ 🏠 Fixed Indoor-House-to-Bamboo-Field World Teleportation (`bot/episode_continuity.py`, `bot/clippin_diorama_engine.py`): Naka-lock na sa loob ng bahay (`filipino_home_room`) ang mga eksenang `'nakatitig sa pinto'` / `'loob ng lumang bahay'` imbes na itapon sa `rural_provincial_path`!",
+    "🔐 ClippinAmaze AI Office v5.2.0 Protected Binary Update (70 native .pyd modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/3.4.0/patch_v3.4.0_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/3.4.0",
-  "sha256": "8740c79344875127672951b8647015825411bdd7393a6164eba1d1d8cf89d8c9"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/5.2.0/patch_v5.2.0_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/5.2.0",
+  "sha256": "cd06717c8729fcaaa0d2f6ba650977aef6d76d217aabca71d82eb2268c5ce6aa"
 }
