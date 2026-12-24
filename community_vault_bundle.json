@@ -1,16 +1,274 @@
 {
   "schema_version": 1,
-  "app_version": "3.4.0",
+  "app_version": "5.2.0",
   "repo": "Meliodasz0012/clippinamaze-updates",
-  "generated_at": "2026-12-23T06:25:32.926169+00:00",
+  "generated_at": "2026-12-24T08:19:25.487467+00:00",
   "contributor": "ClippinAmaze-Owner",
   "counts": {
-    "worlds_3d": 4,
-    "props": 24,
+    "worlds_3d": 13,
+    "props": 42,
     "motifs": 0,
-    "skill_rules": 15
+    "skill_rules": 32
   },
   "worlds_3d": [
+    {
+      "slug": "abandoned_room_1994",
+      "title": "Abandoned Room 1994",
+      "shell": "room",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#f97316",
+        "fogHex": "#78350f",
+        "fogDensity": 0.04,
+        "floorHex": "#292524",
+        "wallHex": "#44403c",
+        "wainscotHex": "#1c1917",
+        "ceilHex": "#1c1917",
+        "ambientHex": "#a59287",
+        "keyLightHex": "#fbbf24"
+      },
+      "structures": [
+        {
+          "shape": "bars",
+          "size": [
+            2.0,
+            2.0,
+            0.1
+          ],
+          "pos": [
+            2.0,
+            1.5,
+            -4.0
+          ],
+          "rotY": 0.0,
+          "color": "#78350f",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "table_set",
+          "size": [
+            1.2,
+            0.8,
+            0.6
+          ],
+          "pos": [
+            -1.0,
+            0.0,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#1c1917",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.2,
+            3.0,
+            0.2
+          ],
+          "pos": [
+            0.0,
+            1.5,
+            -5.0
+          ],
+          "rotY": 0.0,
+          "color": "#44403c",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.8,
+            0.6,
+            1.0
+          ],
+          "pos": [
+            1.0,
+            0.3,
+            -2.5
+          ],
+          "rotY": 0.0,
+          "color": "#78350f",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "pos": [
+            1.0,
+            0.7,
+            -2.5
+          ],
+          "rotY": 0.0,
+          "color": "#ffffff",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "arch",
+          "size": [
+            1.5,
+            2.0,
+            0.2
+          ],
+          "pos": [
+            -2.5,
+            1.0,
+            -3.5
+          ],
+          "rotY": 0.0,
+          "color": "#1c1917",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        }
+      ],
+      "tags": [
+        "abandoned",
+        "room",
+        "1994"
+      ],
+      "source": "ai_director_inline",
+      "updated_at": "2026-12-23T21:50:15.207227+00:00"
+    },
+    {
+      "slug": "bpo_locker_room",
+      "title": "BPO Locker Room",
+      "shell": "room",
+      "isIndoorWarm": false,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#000000",
+        "fogHex": "#1e293b",
+        "fogDensity": 0.02,
+        "floorHex": "#334155",
+        "wallHex": "#475569",
+        "wainscotHex": "#1e293b",
+        "ceilHex": "#94a3b8",
+        "ambientHex": "#8c98a9",
+        "keyLightHex": "#e2e8f0"
+      },
+      "structures": [
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            2.2,
+            0.5
+          ],
+          "pos": [
+            -1.5,
+            1.1,
+            -2.5
+          ],
+          "rotY": 0.0,
+          "color": "#475569",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            2.2,
+            0.5
+          ],
+          "pos": [
+            -1.0,
+            1.1,
+            -2.5
+          ],
+          "rotY": 0.0,
+          "color": "#475569",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            2.2,
+            0.5
+          ],
+          "pos": [
+            -0.5,
+            1.1,
+            -2.5
+          ],
+          "rotY": 0.0,
+          "color": "#475569",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "window_grid",
+          "size": [
+            0.8,
+            1.2,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            1.5,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#94a3b8",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "bench_row",
+          "size": [
+            2.0,
+            0.4,
+            0.4
+          ],
+          "pos": [
+            0.0,
+            0.2,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#1e293b",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.3,
+            3.0,
+            0.3
+          ],
+          "pos": [
+            2.0,
+            1.5,
+            -2.8
+          ],
+          "rotY": 0.0,
+          "color": "#334155",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        }
+      ],
+      "tags": [
+        "bpo",
+        "locker",
+        "room"
+      ],
+      "source": "ai_director_inline",
+      "updated_at": "2026-12-23T21:50:15.229323+00:00"
+    },
     {
       "slug": "courtroom_trial_hall",
       "title": "Courtroom Trial Hall",
@@ -56,7 +314,7 @@
           "pos": [
             -1.45,
             0.39,
-            -2.1
+            -2.45
           ],
           "rotY": 0.0,
           "color": "#78350f",
@@ -73,7 +331,7 @@
           "pos": [
             1.45,
             0.39,
-            -2.1
+            -2.45
           ],
           "rotY": 0.0,
           "color": "#78350f",
@@ -104,7 +362,7 @@
         "hall"
       ],
       "source": "procedural_3d_architect",
-      "updated_at": "2026-12-23T00:06:04.979223+00:00"
+      "updated_at": "2026-12-23T21:50:15.247547+00:00"
     },
     {
       "slug": "cozy_cafe_diner",
@@ -151,7 +409,7 @@
           "pos": [
             1.35,
             0.38,
-            -1.95
+            -2.45
           ],
           "rotY": 0.0,
           "color": "#78350f",
@@ -185,7 +443,7 @@
           "pos": [
             0.0,
             3.25,
-            -2.0
+            -2.45
           ],
           "rotY": 0.0,
           "color": "#fef08a",
@@ -199,7 +457,960 @@
         "diner"
       ],
       "source": "procedural_3d_architect",
-      "updated_at": "2026-12-23T01:12:13.892043+00:00"
+      "updated_at": "2026-12-23T21:50:15.266476+00:00"
+    },
+    {
+      "slug": "darkroom_red",
+      "title": "The Darkroom",
+      "shell": "room",
+      "isIndoorWarm": false,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#000000",
+        "fogHex": "#330000",
+        "fogDensity": 0.058,
+        "floorHex": "#1a0000",
+        "wallHex": "#2a0000",
+        "wainscotHex": "#000000",
+        "ceilHex": "#000000",
+        "ambientHex": "#ab8e8e",
+        "keyLightHex": "#ffa3a3"
+      },
+      "structures": [
+        {
+          "shape": "table_set",
+          "size": [
+            3.0,
+            0.8,
+            1.0
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -4.2
+          ],
+          "rotY": 0.0,
+          "color": "#1a0000",
+          "emissive": "#330000",
+          "emissiveIntensity": 0.1
+        },
+        {
+          "shape": "bars",
+          "size": [
+            3.0,
+            0.1,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            2.5,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#1a0000",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "screen",
+          "size": [
+            0.2,
+            0.3,
+            0.04
+          ],
+          "pos": [
+            -0.5,
+            2.2,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#330000",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "screen",
+          "size": [
+            0.2,
+            0.3,
+            0.04
+          ],
+          "pos": [
+            0.5,
+            2.2,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#330000",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.2,
+            3.0,
+            0.2
+          ],
+          "pos": [
+            -1.5,
+            1.5,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#000000",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.1,
+            0.4
+          ],
+          "pos": [
+            0.0,
+            0.8,
+            -2.5
+          ],
+          "rotY": 0.0,
+          "color": "#ffffff",
+          "emissive": "#ff0000",
+          "emissiveIntensity": 0.2
+        }
+      ],
+      "tags": [
+        "darkroom",
+        "red"
+      ],
+      "source": "ai_director_inline",
+      "updated_at": "2026-12-23T22:15:29.079598+00:00"
+    },
+    {
+      "slug": "dim_doorstep",
+      "title": "Dim Doorstep",
+      "shell": "room",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#161d2b",
+        "fogHex": "#1e2738",
+        "fogDensity": 0.045,
+        "floorHex": "#6b4c35",
+        "wallHex": "#e2d5c3",
+        "wainscotHex": "#47362b",
+        "ceilHex": "#cbbba4",
+        "ambientHex": "#fef3c7",
+        "keyLightHex": "#fde68a"
+      },
+      "structures": [
+        {
+          "shape": "window_grid",
+          "size": [
+            2.4,
+            1.45,
+            0.12
+          ],
+          "pos": [
+            0.0,
+            2.15,
+            -7.1
+          ],
+          "rotY": 0.0,
+          "color": "#334155",
+          "emissive": "#fde68a",
+          "emissiveIntensity": 0.5
+        },
+        {
+          "shape": "table_set",
+          "size": [
+            1.5,
+            0.78,
+            0.85
+          ],
+          "pos": [
+            1.25,
+            0.39,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#6b3a19",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.34,
+            3.7,
+            0.34
+          ],
+          "pos": [
+            2.7,
+            1.85,
+            -4.4
+          ],
+          "rotY": 0.0,
+          "color": "#5c4033",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        }
+      ],
+      "tags": [
+        "dim",
+        "doorstep"
+      ],
+      "source": "procedural_3d_architect",
+      "updated_at": "2026-12-23T21:50:15.284369+00:00"
+    },
+    {
+      "slug": "mateo_photo_studio",
+      "title": "Mateo's Analog Studio",
+      "shell": "room",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#87ceeb",
+        "fogHex": "#fef3c7",
+        "fogDensity": 0.015,
+        "floorHex": "#451a03",
+        "wallHex": "#f5f5f4",
+        "wainscotHex": "#78350f",
+        "ceilHex": "#e7e5e4",
+        "ambientHex": "#cbd5e1",
+        "keyLightHex": "#fff3d6"
+      },
+      "structures": [
+        {
+          "shape": "table_set",
+          "size": [
+            2.0,
+            1.0,
+            1.0
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#78350f",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.3,
+            3.0,
+            0.3
+          ],
+          "pos": [
+            -2.0,
+            1.5,
+            -4.0
+          ],
+          "rotY": 0.0,
+          "color": "#d6d3d1",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "window_grid",
+          "size": [
+            2.0,
+            2.0,
+            0.1
+          ],
+          "pos": [
+            2.0,
+            1.5,
+            -5.0
+          ],
+          "rotY": 0.0,
+          "color": "#ffffff",
+          "emissive": "#ffffff",
+          "emissiveIntensity": 0.2
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.5,
+            2.0,
+            0.2
+          ],
+          "pos": [
+            -3.0,
+            1.0,
+            -2.5
+          ],
+          "rotY": 0.0,
+          "color": "#44403c",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "pos": [
+            0.0,
+            1.0,
+            -3.2
+          ],
+          "rotY": 0.0,
+          "color": "#1c1917",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "arch",
+          "size": [
+            2.0,
+            2.5,
+            0.5
+          ],
+          "pos": [
+            0.0,
+            1.25,
+            -6.0
+          ],
+          "rotY": 0.0,
+          "color": "#a8a29e",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        }
+      ],
+      "tags": [
+        "mateo",
+        "photo",
+        "studio"
+      ],
+      "source": "ai_director_inline",
+      "updated_at": "2026-12-23T21:50:15.304528+00:00"
+    },
+    {
+      "slug": "mateo_workstation",
+      "title": "Mateo's Analytical Atelier",
+      "shell": "room",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#0a0a0f",
+        "fogHex": "#1a1a24",
+        "fogDensity": 0.03,
+        "floorHex": "#2a2420",
+        "wallHex": "#3d3d45",
+        "wainscotHex": "#25252b",
+        "ceilHex": "#1a1a1c",
+        "ambientHex": "#96969d",
+        "keyLightHex": "#ffb256"
+      },
+      "structures": [
+        {
+          "shape": "box",
+          "size": [
+            4.0,
+            0.1,
+            1.5
+          ],
+          "pos": [
+            0.0,
+            0.7,
+            -4.2
+          ],
+          "rotY": 0.0,
+          "color": "#5c4033",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.1,
+            0.7,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            0.35,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#222222",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.6,
+            0.05,
+            0.8
+          ],
+          "pos": [
+            -0.8,
+            0.71,
+            -2.45
+          ],
+          "rotY": 0.2,
+          "color": "#ffffff",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.6,
+            0.05,
+            0.8
+          ],
+          "pos": [
+            -0.2,
+            0.71,
+            -2.45
+          ],
+          "rotY": -0.1,
+          "color": "#eeeeee",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "torus",
+          "size": [
+            0.15,
+            0.05,
+            0.32
+          ],
+          "pos": [
+            0.5,
+            0.75,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#999999",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            0.3,
+            0.04
+          ],
+          "pos": [
+            0.65,
+            0.75,
+            -2.45
+          ],
+          "rotY": 1.5,
+          "color": "#443322",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "cone",
+          "size": [
+            0.3,
+            0.4,
+            0.3
+          ],
+          "pos": [
+            -1.4,
+            1.1,
+            -2.45
+          ],
+          "rotY": 0.5,
+          "color": "#333333",
+          "emissive": "#ffaa44",
+          "emissiveIntensity": 1.2
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            0.4,
+            0.05
+          ],
+          "pos": [
+            -1.4,
+            0.9,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#222222",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "pos": [
+            1.2,
+            0.75,
+            -2.45
+          ],
+          "rotY": 0.4,
+          "color": "#cc3333",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.08,
+            0.08,
+            0.08
+          ],
+          "pos": [
+            1.35,
+            0.75,
+            -2.45
+          ],
+          "rotY": -0.2,
+          "color": "#3366cc",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "window_grid",
+          "size": [
+            1.2,
+            1.2,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            1.8,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#111115",
+          "emissive": "#1a1a24",
+          "emissiveIntensity": 0.5
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.0,
+            0.05,
+            0.4
+          ],
+          "pos": [
+            1.8,
+            1.5,
+            -2.45
+          ],
+          "rotY": 1.57,
+          "color": "#4a3a30",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.3,
+            0.6,
+            0.3
+          ],
+          "pos": [
+            1.6,
+            0.3,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#333333",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "bars",
+          "size": [
+            0.8,
+            2.5,
+            0.05
+          ],
+          "pos": [
+            -1.9,
+            1.25,
+            -2.45
+          ],
+          "rotY": 1.57,
+          "color": "#222222",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "screen",
+          "size": [
+            0.5,
+            0.4,
+            0.04
+          ],
+          "pos": [
+            0.0,
+            1.0,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#111111",
+          "emissive": "#224466",
+          "emissiveIntensity": 0.3
+        }
+      ],
+      "tags": [
+        "workshop",
+        "detective",
+        "photography",
+        "tactile"
+      ],
+      "source": "llm_architect:gemini-3-flash-preview",
+      "updated_at": "2026-12-23T21:50:15.329149+00:00"
+    },
+    {
+      "slug": "parcel_living_room",
+      "title": "Parcel Living Room",
+      "shell": "room",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#161d2b",
+        "fogHex": "#1e2738",
+        "fogDensity": 0.045,
+        "floorHex": "#6b4c35",
+        "wallHex": "#e2d5c3",
+        "wainscotHex": "#47362b",
+        "ceilHex": "#cbbba4",
+        "ambientHex": "#fef3c7",
+        "keyLightHex": "#fde68a"
+      },
+      "structures": [
+        {
+          "shape": "window_grid",
+          "size": [
+            2.4,
+            1.45,
+            0.12
+          ],
+          "pos": [
+            0.0,
+            2.15,
+            -7.1
+          ],
+          "rotY": 0.0,
+          "color": "#334155",
+          "emissive": "#fde68a",
+          "emissiveIntensity": 0.5
+        },
+        {
+          "shape": "table_set",
+          "size": [
+            1.5,
+            0.78,
+            0.85
+          ],
+          "pos": [
+            1.25,
+            0.39,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#6b3a19",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.34,
+            3.7,
+            0.34
+          ],
+          "pos": [
+            2.7,
+            1.85,
+            -4.4
+          ],
+          "rotY": 0.0,
+          "color": "#5c4033",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        }
+      ],
+      "tags": [
+        "parcel",
+        "living",
+        "room"
+      ],
+      "source": "procedural_3d_architect",
+      "updated_at": "2026-12-23T21:50:15.346831+00:00"
+    },
+    {
+      "slug": "quiapo_photo_studio",
+      "title": "Nestor's Legacy Studio",
+      "shell": "room",
+      "isIndoorWarm": true,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#1a1a1a",
+        "fogHex": "#4a3728",
+        "fogDensity": 0.05,
+        "floorHex": "#3d2b1f",
+        "wallHex": "#5c4033",
+        "wainscotHex": "#2b1b12",
+        "ceilHex": "#1a110a",
+        "ambientHex": "#a1938a",
+        "keyLightHex": "#ffdca8"
+      },
+      "structures": [
+        {
+          "shape": "table_set",
+          "size": [
+            3.0,
+            1.0,
+            1.5
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -4.2
+          ],
+          "rotY": 0.0,
+          "color": "#4a3020",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.4,
+            4.0,
+            0.4
+          ],
+          "pos": [
+            -2.5,
+            2.0,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#2b1b12",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "window_grid",
+          "size": [
+            2.0,
+            2.0,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            2.0,
+            -4.0
+          ],
+          "rotY": 0.0,
+          "color": "#1a1a1a",
+          "emissive": "#3d2b1f",
+          "emissiveIntensity": 0.2
+        },
+        {
+          "shape": "box",
+          "size": [
+            4.0,
+            3.0,
+            0.2
+          ],
+          "pos": [
+            0.0,
+            1.5,
+            -4.5
+          ],
+          "rotY": 0.0,
+          "color": "#3d2b1f",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "bench_row",
+          "size": [
+            2.0,
+            0.5,
+            0.5
+          ],
+          "pos": [
+            2.0,
+            0.0,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#4a3020",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "arch",
+          "size": [
+            2.0,
+            3.0,
+            0.5
+          ],
+          "pos": [
+            -3.0,
+            1.5,
+            -2.5
+          ],
+          "rotY": 0.0,
+          "color": "#2b1b12",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        }
+      ],
+      "tags": [
+        "quiapo",
+        "photo",
+        "studio"
+      ],
+      "source": "ai_director_inline",
+      "updated_at": "2026-12-23T22:13:41.971245+00:00"
+    },
+    {
+      "slug": "radio_booth_neon",
+      "title": "FM Radio Studio",
+      "shell": "room",
+      "isIndoorWarm": false,
+      "weather": "clear",
+      "palette": {
+        "skyHex": "#000000",
+        "fogHex": "#0a0a1a",
+        "fogDensity": 0.05,
+        "floorHex": "#1a1a1a",
+        "wallHex": "#0f172a",
+        "wainscotHex": "#1e293b",
+        "ceilHex": "#020617",
+        "ambientHex": "#91979f",
+        "keyLightHex": "#a0c2fa"
+      },
+      "structures": [
+        {
+          "shape": "table_set",
+          "size": [
+            3.0,
+            1.0,
+            2.0
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -4.2
+          ],
+          "rotY": 0.0,
+          "color": "#334155",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "screen",
+          "size": [
+            1.2,
+            0.8,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            1.2,
+            -2.8
+          ],
+          "rotY": 0.0,
+          "color": "#1e293b",
+          "emissive": "#3b82f6",
+          "emissiveIntensity": 0.8
+        },
+        {
+          "shape": "pillar_pair",
+          "size": [
+            0.4,
+            3.0,
+            0.4
+          ],
+          "pos": [
+            -2.0,
+            1.5,
+            -3.0
+          ],
+          "rotY": 0.0,
+          "color": "#0f172a",
+          "emissive": "#3b82f6",
+          "emissiveIntensity": 0.4
+        },
+        {
+          "shape": "window_grid",
+          "size": [
+            2.0,
+            1.5,
+            0.1
+          ],
+          "pos": [
+            2.0,
+            1.5,
+            -3.5
+          ],
+          "rotY": 0.0,
+          "color": "#1e293b",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.5,
+            0.3,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            2.2,
+            -2.9
+          ],
+          "rotY": 0.0,
+          "color": "#450a0a",
+          "emissive": "#ef4444",
+          "emissiveIntensity": 1.0
+        },
+        {
+          "shape": "bars",
+          "size": [
+            0.1,
+            1.0,
+            0.1
+          ],
+          "pos": [
+            -0.5,
+            1.0,
+            -2.45
+          ],
+          "rotY": 0.0,
+          "color": "#94a3b8",
+          "emissive": "#000000",
+          "emissiveIntensity": 0.0
+        }
+      ],
+      "tags": [
+        "radio",
+        "booth",
+        "neon"
+      ],
+      "source": "ai_director_inline",
+      "updated_at": "2026-12-24T05:02:43.557839+00:00"
     },
     {
       "slug": "submarine_sonar_room",
@@ -314,7 +1525,7 @@
           "pos": [
             0.0,
             3.45,
-            -2.2
+            -2.45
           ],
           "rotY": 0.0,
           "color": "#ef4444",
@@ -328,7 +1539,7 @@
         "room"
       ],
       "source": "procedural_3d_architect",
-      "updated_at": "2026-12-23T00:06:04.966658+00:00"
+      "updated_at": "2026-12-23T21:50:15.366923+00:00"
     },
     {
       "slug": "subway_commuter_car",
@@ -392,7 +1603,7 @@
           "pos": [
             1.35,
             1.7,
-            -2.2
+            -2.45
           ],
           "rotY": 0.0,
           "color": "#cbd5e1",
@@ -440,188 +1651,32 @@
         "car"
       ],
       "source": "procedural_3d_architect",
-      "updated_at": "2026-12-23T00:06:04.966658+00:00"
+      "updated_at": "2026-12-23T21:50:15.388971+00:00"
     }
   ],
   "props": [
     {
-      "slug": "coffee_tray",
+      "slug": "alcohol_bottle",
       "kind": "composite",
-      "label": "Coffee Tray",
-      "attachment": "hand",
-      "scale": 1.0,
-      "tags": [
-        "coffee",
-        "coffee_tray",
-        "cups",
-        "tray"
-      ],
-      "parts": [
-        {
-          "shape": "box",
-          "size": [
-            0.25,
-            0.05,
-            0.15
-          ],
-          "pos": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#5c4033",
-          "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-23T02:07:44.142305+00:00"
-    },
-    {
-      "slug": "crescent_moon_necklace",
-      "kind": "composite",
-      "label": "Crescent Moon Necklace",
-      "attachment": "hand",
-      "scale": 1.0,
-      "tags": [
-        "crescent",
-        "crescent_moon_necklace",
-        "jewelry",
-        "moon",
-        "necklace",
-        "silver"
-      ],
-      "parts": [
-        {
-          "shape": "torus",
-          "size": [
-            0.08,
-            0.08,
-            0.02
-          ],
-          "pos": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#c0c0c0",
-          "emissive": false
-        },
-        {
-          "shape": "cone",
-          "size": [
-            0.03,
-            0.05,
-            0.02
-          ],
-          "pos": [
-            0.02,
-            -0.03,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#e0e0e0",
-          "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-23T02:41:49.631055+00:00"
-    },
-    {
-      "slug": "dona_paz_manifest",
-      "kind": "composite",
-      "label": "Dona Paz Manifest",
-      "attachment": "pedestal",
-      "scale": 1.0,
-      "tags": [
-        "archive",
-        "dona",
-        "dona_paz_manifest",
-        "ledger",
-        "manifest",
-        "maritime",
-        "paz"
-      ],
-      "parts": [
-        {
-          "shape": "box",
-          "size": [
-            0.4,
-            0.05,
-            0.6
-          ],
-          "pos": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#f5f5dc",
-          "emissive": false
-        },
-        {
-          "shape": "box",
-          "size": [
-            0.05,
-            0.06,
-            0.6
-          ],
-          "pos": [
-            -0.2,
-            0.0,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#8b0000",
-          "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-22T02:16:42.400371+00:00"
-    },
-    {
-      "slug": "gold_terminal_link",
-      "kind": "composite",
-      "label": "Gold Terminal Link",
+      "label": "Alcohol Bottle",
       "attachment": "ground",
       "scale": 1.0,
       "tags": [
-        "clasp",
-        "gold",
-        "gold_terminal_link",
-        "link",
-        "ornament",
-        "terminal"
+        "alcohol",
+        "alcohol_bottle",
+        "bottle"
       ],
       "parts": [
         {
           "shape": "cylinder",
           "size": [
-            0.15,
+            0.06,
             0.2,
-            0.15
+            0.06
           ],
           "pos": [
             0.0,
-            0.1,
+            0.0,
             0.0
           ],
           "rot": [
@@ -629,19 +1684,19 @@
             0.0,
             0.0
           ],
-          "color": "#dca130",
+          "color": "#2e7d32",
           "emissive": false
         },
         {
-          "shape": "sphere",
+          "shape": "cylinder",
           "size": [
-            0.1,
-            0.1,
-            0.1
+            0.02,
+            0.05,
+            0.02
           ],
           "pos": [
             0.0,
-            0.25,
+            0.12,
             0.0
           ],
           "rot": [
@@ -649,88 +1704,227 @@
             0.0,
             0.0
           ],
-          "color": "#f1b73e",
+          "color": "#bdbdbd",
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-21T04:10:11.190334+00:00"
+      "updated_at": "2026-12-24T06:01:54.267040+00:00"
     },
     {
-      "slug": "granulated_gold_bead",
+      "slug": "backpack",
       "kind": "composite",
-      "label": "Granulated Gold Bead",
-      "attachment": "ground",
-      "scale": 1.0,
-      "tags": [
-        "bead",
-        "gold",
-        "granulated",
-        "granulated_gold_bead",
-        "granulation"
-      ],
-      "parts": [
-        {
-          "shape": "sphere",
-          "size": [
-            0.2,
-            0.2,
-            0.2
-          ],
-          "pos": [
-            0.0,
-            0.1,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#e0a634",
-          "emissive": false
-        },
-        {
-          "shape": "sphere",
-          "size": [
-            0.05,
-            0.05,
-            0.05
-          ],
-          "pos": [
-            0.08,
-            0.15,
-            0.08
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#fcd764",
-          "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-21T04:14:57.552944+00:00"
-    },
-    {
-      "slug": "handwritten_note",
-      "kind": "composite",
-      "label": "Handwritten Note",
+      "label": "Commuter Backpack",
       "attachment": "hand",
       "scale": 1.0,
       "tags": [
-        "handwritten",
-        "handwritten_note",
-        "note",
-        "paper",
-        "sticky_note"
+        "backpack",
+        "bag",
+        "commuter_bag",
+        "messenger_bag",
+        "school_bag"
       ],
       "parts": [
         {
           "shape": "box",
           "size": [
-            0.08,
-            0.08,
+            0.28,
+            0.36,
+            0.16
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#64748b",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.22,
+            0.16,
+            0.05
+          ],
+          "pos": [
+            0.0,
+            -0.07,
+            0.1
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#475569",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.04,
+            0.15,
+            0.11
+          ],
+          "pos": [
+            0.155,
+            -0.07,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#334155",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.14,
+            0.028,
+            0.025
+          ],
+          "pos": [
+            0.0,
+            0.2,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#1e293b",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.660948+00:00"
+    },
+    {
+      "slug": "beep_card",
+      "kind": "composite",
+      "label": "Commuter Transit Card",
+      "attachment": "hand",
+      "scale": 1.05,
+      "tags": [
+        "beep",
+        "beep_card",
+        "card",
+        "id_card",
+        "mrt_card",
+        "ticket",
+        "train_card",
+        "transit_card"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.19,
+            0.12,
+            0.014
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#1d4ed8",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.192,
+            0.028,
+            0.016
+          ],
+          "pos": [
+            0.0,
+            0.048,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.038,
+            0.032,
+            0.018
+          ],
+          "pos": [
+            -0.052,
+            0.004,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.026,
+            0.026,
+            0.016
+          ],
+          "pos": [
+            0.056,
+            -0.014,
+            0.004
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f43f5e",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.673538+00:00"
+    },
+    {
+      "slug": "blurred_film_negatives",
+      "kind": "composite",
+      "label": "Blurred Film Negatives",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "blurred",
+        "blurred_film_negatives",
+        "film",
+        "negatives"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.035,
+            0.5,
             0.01
           ],
           "pos": [
@@ -743,11 +1937,810 @@
             0.0,
             0.0
           ],
-          "color": "#fef08a",
+          "color": "#1c1917",
+          "emissive": false
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.02,
+            0.02,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f5f5f4",
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-23T02:32:30.162896+00:00"
+      "updated_at": "2026-12-23T21:50:14.693601+00:00"
+    },
+    {
+      "slug": "booking_app_phone",
+      "kind": "composite",
+      "label": "Ride Booking App Smartphone",
+      "attachment": "hand",
+      "scale": 1.25,
+      "tags": [
+        "app",
+        "booking",
+        "booking_app",
+        "booking_app_phone",
+        "cracked_phone",
+        "joyride_app",
+        "paid_notification",
+        "phone",
+        "ride_app",
+        "rider_phone",
+        "tracker_phone"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.22,
+            0.22,
+            0.03
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#334155",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.24,
+            0.025,
+            0.04
+          ],
+          "pos": [
+            0.0,
+            -0.11,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f59e0b",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            0.04,
+            0.04
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.02
+          ],
+          "rot": [
+            1.57,
+            0.0,
+            0.0
+          ],
+          "color": "#38bdf8",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-23T20:45:25.260101+00:00"
+    },
+    {
+      "slug": "coffee_cup",
+      "kind": "composite",
+      "label": "Takeaway Coffee Cup",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "coffee",
+        "coffee_cup",
+        "cup",
+        "iced_coffee",
+        "kape",
+        "milk_tea"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.072,
+            0.18,
+            0.056
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#78350f",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.076,
+            0.075,
+            0.068
+          ],
+          "pos": [
+            0.0,
+            0.01,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#d6b382",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.026,
+            0.08
+          ],
+          "pos": [
+            0.0,
+            0.12,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.01,
+            0.11,
+            0.01
+          ],
+          "pos": [
+            0.015,
+            0.18,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            -0.15
+          ],
+          "color": "#16a34a",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.712130+00:00"
+    },
+    {
+      "slug": "coffee_tray",
+      "kind": "composite",
+      "label": "Coffee Tray",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "coffee",
+        "coffee_cup",
+        "coffee_tray",
+        "cup",
+        "iced_coffee",
+        "kape",
+        "milk_tea",
+        "tray"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.072,
+            0.18,
+            0.056
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#78350f",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.076,
+            0.075,
+            0.068
+          ],
+          "pos": [
+            0.0,
+            0.01,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#d6b382",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.026,
+            0.08
+          ],
+          "pos": [
+            0.0,
+            0.12,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.01,
+            0.11,
+            0.01
+          ],
+          "pos": [
+            0.015,
+            0.18,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            -0.15
+          ],
+          "color": "#16a34a",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.733319+00:00"
+    },
+    {
+      "slug": "crescent_moon_necklace",
+      "kind": "composite",
+      "label": "Crescent Moon Necklace",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "alahas",
+        "crescent",
+        "crescent_moon_necklace",
+        "gold",
+        "kamagi",
+        "kwintas",
+        "moon",
+        "necklace"
+      ],
+      "parts": [
+        {
+          "shape": "torus",
+          "size": [
+            0.22,
+            0.042,
+            0.22
+          ],
+          "pos": [
+            0.0,
+            0.22,
+            0.0
+          ],
+          "rot": [
+            1.3,
+            0.0,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": true
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.065,
+            0.065,
+            0.065
+          ],
+          "pos": [
+            0.0,
+            0.06,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.04,
+            0.28
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#7f1d1d",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.753392+00:00"
+    },
+    {
+      "slug": "developing_tray",
+      "kind": "composite",
+      "label": "Developing Tray",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "developing",
+        "developing_tray",
+        "tray"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.4,
+            0.05,
+            0.3
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffffff",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.38,
+            0.04,
+            0.28
+          ],
+          "pos": [
+            0.0,
+            0.01,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#330000",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T22:15:29.054538+00:00"
+    },
+    {
+      "slug": "dirty_envelope",
+      "kind": "composite",
+      "label": "Dirty Envelope",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "dirty",
+        "dirty_envelope",
+        "envelope"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.2,
+            0.02,
+            0.3
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#8d6e63",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.18,
+            0.01,
+            0.28
+          ],
+          "pos": [
+            0.0,
+            0.01,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#5d4037",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-24T05:59:29.387545+00:00"
+    },
+    {
+      "slug": "earphones",
+      "kind": "composite",
+      "label": "Wired Earphones",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "earbuds",
+        "earphones",
+        "headphones",
+        "headset",
+        "wired_earphones"
+      ],
+      "parts": [
+        {
+          "shape": "torus",
+          "size": [
+            0.085,
+            0.014,
+            0.085
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "rot": [
+            0.2,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.034,
+            0.034,
+            0.034
+          ],
+          "pos": [
+            -0.055,
+            0.09,
+            0.01
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e2e8f0",
+          "emissive": false
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.034,
+            0.034,
+            0.034
+          ],
+          "pos": [
+            0.055,
+            0.09,
+            0.01
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e2e8f0",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.012,
+            0.055,
+            0.012
+          ],
+          "pos": [
+            0.0,
+            -0.07,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#94a3b8",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.774521+00:00"
+    },
+    {
+      "slug": "gold_terminal_link",
+      "kind": "composite",
+      "label": "Gold Terminal Link",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "bar",
+        "bullion",
+        "ginto",
+        "gold",
+        "gold_terminal_link",
+        "link",
+        "tallano",
+        "terminal"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            -0.08,
+            0.055,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            0.12,
+            0.055,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            -0.08,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.1,
+            0.15
+          ],
+          "pos": [
+            0.02,
+            0.16,
+            0.06
+          ],
+          "rot": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.793539+00:00"
+    },
+    {
+      "slug": "handkerchief",
+      "kind": "composite",
+      "label": "Folded Handkerchief",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "bimpo",
+        "cloth",
+        "handkerchief",
+        "panyo"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.18,
+            0.026,
+            0.18
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.22,
+            0.25,
+            0.12
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.16,
+            0.022,
+            0.16
+          ],
+          "pos": [
+            0.01,
+            0.022,
+            0.01
+          ],
+          "rot": [
+            0.35,
+            -0.18,
+            0.18
+          ],
+          "color": "#dbeafe",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.185,
+            0.012,
+            0.024
+          ],
+          "pos": [
+            0.0,
+            0.015,
+            0.072
+          ],
+          "rot": [
+            0.22,
+            0.25,
+            0.12
+          ],
+          "color": "#3b82f6",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.809087+00:00"
+    },
+    {
+      "slug": "jeweler_loupe",
+      "kind": "composite",
+      "label": "Jeweler Loupe",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "jeweler",
+        "jeweler_loupe",
+        "loupe"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            0.08,
+            0.05
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#212121",
+          "emissive": false
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.04,
+            0.04,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.04
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e0f7fa",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-24T05:57:05.574531+00:00"
     },
     {
       "slug": "kamagi_chain",
@@ -756,60 +2749,144 @@
       "attachment": "pedestal",
       "scale": 1.0,
       "tags": [
-        "artifact",
+        "bar",
+        "bullion",
         "chain",
-        "filipino",
+        "ginto",
         "gold",
         "kamagi",
-        "kamagi_chain"
+        "kamagi_chain",
+        "tallano"
       ],
       "parts": [
         {
-          "shape": "torus",
+          "shape": "box",
           "size": [
-            0.2,
-            0.2,
-            0.02
+            0.34,
+            0.11,
+            0.16
           ],
           "pos": [
-            0.0,
-            0.0,
+            -0.08,
+            0.055,
             0.0
           ],
           "rot": [
             0.0,
-            0.0,
+            0.1,
             0.0
           ],
-          "color": "#ffd700",
+          "color": "#eab308",
           "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            0.12,
+            0.055,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            -0.08,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.1,
+            0.15
+          ],
+          "pos": [
+            0.02,
+            0.16,
+            0.06
+          ],
+          "rot": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
         }
       ],
-      "updated_at": "2026-12-21T18:57:00.602586+00:00"
+      "updated_at": "2026-12-23T21:50:14.826605+00:00"
     },
     {
       "slug": "kamagi_necklace",
       "kind": "composite",
       "label": "Kamagi Necklace",
-      "attachment": "ground",
+      "attachment": "pedestal",
       "scale": 1.0,
       "tags": [
+        "alahas",
         "gold",
         "kamagi",
         "kamagi_necklace",
+        "kwintas",
         "necklace"
       ],
       "parts": [
         {
           "shape": "torus",
           "size": [
-            0.5,
-            0.5,
-            0.08
+            0.22,
+            0.042,
+            0.22
           ],
           "pos": [
             0.0,
-            0.15,
+            0.22,
+            0.0
+          ],
+          "rot": [
+            1.3,
+            0.0,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": true
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.065,
+            0.065,
+            0.065
+          ],
+          "pos": [
+            0.0,
+            0.06,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.04,
+            0.28
+          ],
+          "pos": [
+            0.0,
+            0.02,
             0.0
           ],
           "rot": [
@@ -817,11 +2894,11 @@
             0.0,
             0.0
           ],
-          "color": "#eab542",
+          "color": "#7f1d1d",
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-21T04:15:50.657563+00:00"
+      "updated_at": "2026-12-23T21:50:14.843047+00:00"
     },
     {
       "slug": "kinnari_gold",
@@ -830,134 +2907,178 @@
       "attachment": "pedestal",
       "scale": 1.0,
       "tags": [
+        "bar",
+        "bullion",
+        "ginto",
         "gold",
         "kinnari",
         "kinnari_gold",
-        "mythology",
-        "statue"
-      ],
-      "parts": [
-        {
-          "shape": "sphere",
-          "size": [
-            0.2,
-            0.2,
-            0.2
-          ],
-          "pos": [
-            0.0,
-            0.3,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#ffd700",
-          "emissive": false
-        },
-        {
-          "shape": "cone",
-          "size": [
-            0.3,
-            0.5,
-            0.3
-          ],
-          "pos": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#ffd700",
-          "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-21T19:01:19.208124+00:00"
-    },
-    {
-      "slug": "kinnari_vessel",
-      "kind": "composite",
-      "label": "Kinnari Vessel",
-      "attachment": "ground",
-      "scale": 1.0,
-      "tags": [
-        "gold",
-        "kinnari",
-        "kinnari_vessel",
-        "statue",
-        "vessel"
-      ],
-      "parts": [
-        {
-          "shape": "sphere",
-          "size": [
-            0.3,
-            0.3,
-            0.35
-          ],
-          "pos": [
-            0.0,
-            0.25,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#e0a634",
-          "emissive": false
-        },
-        {
-          "shape": "cone",
-          "size": [
-            0.2,
-            0.3,
-            0.2
-          ],
-          "pos": [
-            0.0,
-            0.45,
-            0.1
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#f1b73e",
-          "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-21T04:16:48.755743+00:00"
-    },
-    {
-      "slug": "manifest_1987",
-      "kind": "composite",
-      "label": "Manifest 1987",
-      "attachment": "pedestal",
-      "scale": 1.0,
-      "tags": [
-        "1987",
-        "document",
-        "historical",
-        "manifest",
-        "manifest_1987",
-        "paper"
+        "tallano"
       ],
       "parts": [
         {
           "shape": "box",
           "size": [
-            0.2,
-            0.01,
-            0.3
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            -0.08,
+            0.055,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            0.12,
+            0.055,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            -0.08,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.1,
+            0.15
+          ],
+          "pos": [
+            0.02,
+            0.16,
+            0.06
+          ],
+          "rot": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.862164+00:00"
+    },
+    {
+      "slug": "kinnari_vessel",
+      "kind": "composite",
+      "label": "Kinnari Vessel",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "bar",
+        "bullion",
+        "ginto",
+        "gold",
+        "kinnari",
+        "kinnari_vessel",
+        "tallano",
+        "vessel"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            -0.08,
+            0.055,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            0.12,
+            0.055,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            -0.08,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.1,
+            0.15
+          ],
+          "pos": [
+            0.02,
+            0.16,
+            0.06
+          ],
+          "rot": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.879176+00:00"
+    },
+    {
+      "slug": "kodak_film_roll_unclaimed",
+      "kind": "composite",
+      "label": "Kodak Film Roll Unclaimed",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "film",
+        "kodak",
+        "kodak_film_roll_unclaimed",
+        "roll",
+        "unclaimed"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            0.1,
+            0.05
           ],
           "pos": [
             0.0,
@@ -969,11 +3090,31 @@
             0.0,
             0.0
           ],
-          "color": "#fdf5e6",
+          "color": "#fcd34d",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.06,
+            0.03,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.03
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffffff",
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-22T07:04:37.690574+00:00"
+      "updated_at": "2026-12-23T22:28:54.838135+00:00"
     },
     {
       "slug": "maritime_trade_ceramics",
@@ -1008,9 +3149,49 @@
           ],
           "color": "#a8c0ba",
           "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.26,
+            0.098,
+            0.26
+          ],
+          "pos": [
+            0.0,
+            0.17,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.14,
+            0.112,
+            0.065
+          ],
+          "pos": [
+            0.0,
+            0.352,
+            0.0
+          ],
+          "rot": [
+            0.15,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
         }
       ],
-      "updated_at": "2026-12-21T04:17:57.166053+00:00"
+      "updated_at": "2026-12-23T21:50:14.895695+00:00"
     },
     {
       "slug": "matte_black_underbone",
@@ -1045,9 +3226,49 @@
           ],
           "color": "#1a1a1a",
           "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.248,
+            0.224,
+            0.416
+          ],
+          "pos": [
+            0.0,
+            0.4,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.672,
+            0.256,
+            0.104
+          ],
+          "pos": [
+            0.0,
+            0.816,
+            0.0
+          ],
+          "rot": [
+            0.15,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
         }
       ],
-      "updated_at": "2026-12-21T19:05:39.974349+00:00"
+      "updated_at": "2026-12-23T21:50:14.909311+00:00"
     },
     {
       "slug": "megaphone",
@@ -1102,7 +3323,7 @@
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-22T07:56:10.579680+00:00"
+      "updated_at": "2026-12-23T21:50:14.929638+00:00"
     },
     {
       "slug": "museum_display",
@@ -1159,7 +3380,397 @@
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-21T19:03:26.997661+00:00"
+      "updated_at": "2026-12-23T21:50:14.946169+00:00"
+    },
+    {
+      "slug": "parcel_box",
+      "kind": "composite",
+      "label": "Parcel Box",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "box",
+        "parcel",
+        "parcel_box"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.3,
+            0.2,
+            0.3
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#8b5a2b",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.312,
+            0.056,
+            0.312
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.168,
+            0.064,
+            0.078
+          ],
+          "pos": [
+            0.0,
+            0.104,
+            0.0
+          ],
+          "rot": [
+            0.15,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.960933+00:00"
+    },
+    {
+      "slug": "plastic_container_of_adobo",
+      "kind": "composite",
+      "label": "Plastic Container Of Adobo",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "adobo",
+        "box",
+        "case",
+        "container",
+        "of",
+        "plastic",
+        "plastic_container_of_adobo"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.24,
+            0.16,
+            0.18
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#b47b44",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.25,
+            0.036,
+            0.19
+          ],
+          "pos": [
+            0.0,
+            0.082,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#92400e",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.055,
+            0.175,
+            0.192
+          ],
+          "pos": [
+            0.0,
+            0.005,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#fde68a",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.08,
+            0.05,
+            0.016
+          ],
+          "pos": [
+            0.05,
+            0.01,
+            0.095
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.975887+00:00"
+    },
+    {
+      "slug": "pocket_tissue_pack",
+      "kind": "composite",
+      "label": "Pocket Tissue Pack",
+      "attachment": "hand",
+      "scale": 1.15,
+      "tags": [
+        "hygiene",
+        "kleenex",
+        "napkin",
+        "pack",
+        "pocket",
+        "pocket_tissue_pack",
+        "tissue",
+        "tissue_pack",
+        "tisyu"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.22,
+            0.085,
+            0.14
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#bae6fd",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.23,
+            0.03,
+            0.146
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#0284c7",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.025,
+            0.092,
+            0.144
+          ],
+          "pos": [
+            -0.11,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e0f2fe",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.025,
+            0.092,
+            0.144
+          ],
+          "pos": [
+            0.11,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#e0f2fe",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.015,
+            0.045
+          ],
+          "pos": [
+            0.0,
+            0.044,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#1e3a8a",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.095,
+            0.11,
+            0.022
+          ],
+          "pos": [
+            -0.01,
+            0.095,
+            0.004
+          ],
+          "rot": [
+            0.18,
+            0.14,
+            -0.15
+          ],
+          "color": "#ffffff",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.085,
+            0.09,
+            0.02
+          ],
+          "pos": [
+            0.02,
+            0.085,
+            -0.008
+          ],
+          "rot": [
+            -0.22,
+            -0.16,
+            0.24
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:14.992454+00:00"
+    },
+    {
+      "slug": "polaroid_photo",
+      "kind": "composite",
+      "label": "Polaroid Photo",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "photo",
+        "polaroid",
+        "polaroid_photo"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.01,
+            0.12
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffffff",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.08,
+            0.01,
+            0.08
+          ],
+          "pos": [
+            0.0,
+            0.005,
+            0.01
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffeb3b",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-24T06:11:57.778087+00:00"
     },
     {
       "slug": "presidential_plaque",
@@ -1236,7 +3847,140 @@
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-22T23:20:19.955456+00:00"
+      "updated_at": "2026-12-23T21:50:15.007489+00:00"
+    },
+    {
+      "slug": "ring_box",
+      "kind": "composite",
+      "label": "Ring Box",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "box",
+        "engagement",
+        "jewelry",
+        "ring",
+        "ring_box"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#800000",
+          "emissive": false
+        },
+        {
+          "shape": "torus",
+          "size": [
+            0.05,
+            0.05,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.05,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ffd700",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:15.024042+00:00"
+    },
+    {
+      "slug": "rusted_film_canister",
+      "kind": "composite",
+      "label": "Rusted Film Canister",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "canister",
+        "film",
+        "rusted",
+        "rusted_film_canister"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.05,
+            0.08,
+            0.05
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#78350f",
+          "emissive": false
+        },
+        {
+          "shape": "torus",
+          "size": [
+            0.055,
+            0.01,
+            0.055
+          ],
+          "pos": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#451a03",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.03,
+            0.02,
+            0.01
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.026
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#fef3c7",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:15.037628+00:00"
     },
     {
       "slug": "ship_model",
@@ -1293,20 +4037,22 @@
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-22T07:54:16.362719+00:00"
+      "updated_at": "2026-12-23T21:50:15.053357+00:00"
     },
     {
       "slug": "silver_crescent_moon_necklace",
       "kind": "composite",
       "label": "Silver Crescent Moon Necklace",
-      "attachment": "hand",
+      "attachment": "pedestal",
       "scale": 1.0,
       "tags": [
+        "alahas",
         "crescent",
-        "jewelry",
+        "gold",
+        "kamagi",
+        "kwintas",
         "moon",
         "necklace",
-        "pendant",
         "silver",
         "silver_crescent_moon_necklace"
       ],
@@ -1314,9 +4060,524 @@
         {
           "shape": "torus",
           "size": [
+            0.22,
+            0.042,
+            0.22
+          ],
+          "pos": [
+            0.0,
+            0.22,
+            0.0
+          ],
+          "rot": [
+            1.3,
+            0.0,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": true
+        },
+        {
+          "shape": "sphere",
+          "size": [
+            0.065,
+            0.065,
+            0.065
+          ],
+          "pos": [
+            0.0,
             0.06,
-            0.06,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.04,
+            0.28
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#7f1d1d",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:15.067877+00:00"
+    },
+    {
+      "slug": "surigao_gold_chain",
+      "kind": "composite",
+      "label": "Surigao Gold Chain",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "bar",
+        "bullion",
+        "chain",
+        "ginto",
+        "gold",
+        "surigao",
+        "surigao_gold_chain",
+        "tallano"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            -0.08,
+            0.055,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            0.12,
+            0.055,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            -0.08,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.1,
+            0.15
+          ],
+          "pos": [
+            0.02,
+            0.16,
+            0.06
+          ],
+          "rot": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:15.086897+00:00"
+    },
+    {
+      "slug": "surigao_tribute_plaque",
+      "kind": "composite",
+      "label": "Surigao Tribute Plaque",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "bar",
+        "bullion",
+        "ginto",
+        "gold",
+        "plaque",
+        "surigao",
+        "surigao_tribute_plaque",
+        "tallano",
+        "tribute"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            -0.08,
+            0.055,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.1,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            0.12,
+            0.055,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            -0.08,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.1,
+            0.15
+          ],
+          "pos": [
+            0.02,
+            0.16,
+            0.06
+          ],
+          "rot": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:15.101501+00:00"
+    },
+    {
+      "slug": "trophy",
+      "kind": "composite",
+      "label": "Trophy",
+      "attachment": "pedestal",
+      "scale": 1.0,
+      "tags": [
+        "award",
+        "medal",
+        "tropeo",
+        "trophy"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.18,
+            0.08,
+            0.18
+          ],
+          "pos": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#451a03",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            0.14,
+            0.04
+          ],
+          "pos": [
+            0.0,
+            0.15,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#ca8a04",
+          "emissive": false
+        },
+        {
+          "shape": "cone",
+          "size": [
+            0.16,
+            0.22,
+            0.16
+          ],
+          "pos": [
+            0.0,
+            0.3,
+            0.0
+          ],
+          "rot": [
+            3.14,
+            0.0,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:15.115022+00:00"
+    },
+    {
+      "slug": "two_7_eleven_paper_coffee_cups",
+      "kind": "composite",
+      "label": "Two 7 Eleven Paper Coffee Cups",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "coffee",
+        "coffee_cup",
+        "cup",
+        "cups",
+        "eleven",
+        "iced_coffee",
+        "kape",
+        "milk_tea",
+        "paper",
+        "two",
+        "two_7_eleven_paper_coffee_cups"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.072,
+            0.18,
+            0.056
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#78350f",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.076,
+            0.075,
+            0.068
+          ],
+          "pos": [
+            0.0,
+            0.01,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#d6b382",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.08,
+            0.026,
+            0.08
+          ],
+          "pos": [
+            0.0,
+            0.12,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.01,
+            0.11,
             0.01
+          ],
+          "pos": [
+            0.015,
+            0.18,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            -0.15
+          ],
+          "color": "#16a34a",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:15.134153+00:00"
+    },
+    {
+      "slug": "vintage_bulldozer",
+      "kind": "composite",
+      "label": "Vintage Bulldozer",
+      "attachment": "ground",
+      "scale": 1.15,
+      "tags": [
+        "backhoe",
+        "bulldozer",
+        "construction",
+        "excavator",
+        "machine",
+        "vintage",
+        "vintage_bulldozer"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.95,
+            0.26,
+            1.32
+          ],
+          "pos": [
+            0.0,
+            0.16,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#1e293b",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.76,
+            0.44,
+            0.96
+          ],
+          "pos": [
+            0.0,
+            0.5,
+            -0.08
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#eab308",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.64,
+            0.46,
+            0.58
+          ],
+          "pos": [
+            0.0,
+            0.92,
+            -0.18
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#38bdf8",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            1.08,
+            0.42,
+            0.16
+          ],
+          "pos": [
+            0.0,
+            0.24,
+            0.74
+          ],
+          "rot": [
+            0.15,
+            0.0,
+            0.0
+          ],
+          "color": "#ca8a04",
+          "emissive": false
+        }
+      ],
+      "updated_at": "2026-12-23T21:50:15.152335+00:00"
+    },
+    {
+      "slug": "vintage_leica_m3",
+      "kind": "composite",
+      "label": "Vintage Leica M3",
+      "attachment": "ground",
+      "scale": 1.0,
+      "tags": [
+        "leica",
+        "m3",
+        "vintage",
+        "vintage_leica_m3"
+      ],
+      "parts": [
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.06,
+            0.03
           ],
           "pos": [
             0.0,
@@ -1330,50 +4591,33 @@
           ],
           "color": "#d1d5db",
           "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-23T02:27:58.178121+00:00"
-    },
-    {
-      "slug": "surigao_gold_chain",
-      "kind": "composite",
-      "label": "Surigao Gold Chain",
-      "attachment": "ground",
-      "scale": 1.0,
-      "tags": [
-        "artifact",
-        "chain",
-        "gold",
-        "surigao",
-        "surigao_gold_chain"
-      ],
-      "parts": [
+        },
         {
-          "shape": "torus",
+          "shape": "cylinder",
           "size": [
-            0.4,
-            0.4,
-            0.1
+            0.03,
+            0.04,
+            0.03
           ],
           "pos": [
             0.0,
-            0.2,
-            0.0
+            0.0,
+            0.02
           ],
           "rot": [
             0.0,
             0.0,
             0.0
           ],
-          "color": "#e5a93b",
+          "color": "#1f2937",
           "emissive": false
         },
         {
-          "shape": "cylinder",
+          "shape": "torus",
           "size": [
-            0.3,
-            0.1,
-            0.3
+            0.01,
+            0.2,
+            0.01
           ],
           "pos": [
             0.0,
@@ -1385,86 +4629,29 @@
             0.0,
             0.0
           ],
-          "color": "#c48a28",
+          "color": "#000000",
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-21T04:08:34.456447+00:00"
+      "updated_at": "2026-12-23T21:50:15.173412+00:00"
     },
     {
-      "slug": "surigao_tribute_plaque",
+      "slug": "vintage_nikon_slr",
       "kind": "composite",
-      "label": "Surigao Tribute Plaque",
+      "label": "Vintage Nikon Slr",
       "attachment": "ground",
       "scale": 1.0,
       "tags": [
-        "gold",
-        "museum",
-        "plaque",
-        "surigao",
-        "surigao_tribute_plaque",
-        "tribute"
+        "nikon",
+        "slr",
+        "vintage",
+        "vintage_nikon_slr"
       ],
       "parts": [
         {
           "shape": "box",
           "size": [
-            0.4,
             0.3,
-            0.05
-          ],
-          "pos": [
-            0.0,
-            0.2,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#1f1f1f",
-          "emissive": false
-        },
-        {
-          "shape": "box",
-          "size": [
-            0.35,
-            0.25,
-            0.02
-          ],
-          "pos": [
-            0.0,
-            0.2,
-            0.03
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#d4af37",
-          "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-21T04:21:32.577753+00:00"
-    },
-    {
-      "slug": "trophy",
-      "kind": "composite",
-      "label": "Trophy",
-      "attachment": "hand",
-      "scale": 1.0,
-      "tags": [
-        "award",
-        "gold",
-        "trophy"
-      ],
-      "parts": [
-        {
-          "shape": "cone",
-          "size": [
-            0.1,
             0.2,
             0.1
           ],
@@ -1478,78 +4665,39 @@
             0.0,
             0.0
           ],
-          "color": "#ffd700",
+          "color": "#1a1a1a",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.1,
+            0.15,
+            0.1
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.1
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#333333",
           "emissive": false
         },
         {
           "shape": "sphere",
           "size": [
-            0.15,
-            0.15,
-            0.15
-          ],
-          "pos": [
-            0.0,
-            0.15,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#ffd700",
-          "emissive": false
-        }
-      ],
-      "updated_at": "2026-12-22T07:56:10.603689+00:00"
-    },
-    {
-      "slug": "two_7_eleven_paper_coffee_cups",
-      "kind": "composite",
-      "label": "Two 7 Eleven Paper Coffee Cups",
-      "attachment": "pedestal",
-      "scale": 1.0,
-      "tags": [
-        "coffee",
-        "cups",
-        "eleven",
-        "paper",
-        "paper_cup",
-        "two",
-        "two_7_eleven_paper_coffee_cups"
-      ],
-      "parts": [
-        {
-          "shape": "cylinder",
-          "size": [
-            0.08,
-            0.12,
-            0.08
-          ],
-          "pos": [
-            -0.05,
-            0.0,
-            0.0
-          ],
-          "rot": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "color": "#e6e6e6",
-          "emissive": false
-        },
-        {
-          "shape": "cylinder",
-          "size": [
-            0.08,
-            0.12,
-            0.08
-          ],
-          "pos": [
             0.05,
-            0.0,
+            0.05,
+            0.05
+          ],
+          "pos": [
+            0.1,
+            0.1,
             0.0
           ],
           "rot": [
@@ -1557,37 +4705,40 @@
             0.0,
             0.0
           ],
-          "color": "#e6e6e6",
+          "color": "#cbd5e1",
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-23T02:13:11.624618+00:00"
+      "updated_at": "2026-12-23T22:28:54.859023+00:00"
     },
     {
-      "slug": "vintage_bulldozer",
+      "slug": "vintage_transistor_radio",
       "kind": "composite",
-      "label": "Vintage Bulldozer",
-      "attachment": "ground",
-      "scale": 1.0,
+      "label": "Dispatcher Walkie-Talkie Radio",
+      "attachment": "hand",
+      "scale": 1.05,
       "tags": [
-        "bulldozer",
-        "construction",
-        "heavy_machinery",
+        "dispatcher_radio",
+        "handheld_radio",
+        "radio",
+        "radyo",
+        "transistor",
+        "two_way_radio",
         "vintage",
-        "vintage_bulldozer",
-        "yellow"
+        "vintage_transistor_radio",
+        "walkie_talkie"
       ],
       "parts": [
         {
           "shape": "box",
           "size": [
-            2.0,
-            1.5,
-            1.5
+            0.22,
+            0.22,
+            0.03
           ],
           "pos": [
             0.0,
-            0.75,
+            0.0,
             0.0
           ],
           "rot": [
@@ -1595,23 +4746,144 @@
             0.0,
             0.0
           ],
-          "color": "#eebb00",
+          "color": "#334155",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.24,
+            0.025,
+            0.04
+          ],
+          "pos": [
+            0.0,
+            -0.11,
+            0.0
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#f59e0b",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.04,
+            0.04,
+            0.04
+          ],
+          "pos": [
+            0.0,
+            0.02,
+            0.02
+          ],
+          "rot": [
+            1.57,
+            0.0,
+            0.0
+          ],
+          "color": "#38bdf8",
+          "emissive": true
+        }
+      ],
+      "updated_at": "2026-12-24T05:11:16.129993+00:00"
+    },
+    {
+      "slug": "watch_screwdriver",
+      "kind": "composite",
+      "label": "Watch Screwdriver",
+      "attachment": "hand",
+      "scale": 1.0,
+      "tags": [
+        "relo",
+        "screwdriver",
+        "timepiece",
+        "watch",
+        "watch_screwdriver",
+        "wristwatch"
+      ],
+      "parts": [
+        {
+          "shape": "cylinder",
+          "size": [
+            0.095,
+            0.032,
+            0.095
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rot": [
+            1.57,
+            0.0,
+            0.0
+          ],
+          "color": "#cbd5e1",
+          "emissive": false
+        },
+        {
+          "shape": "cylinder",
+          "size": [
+            0.078,
+            0.036,
+            0.078
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            0.004
+          ],
+          "rot": [
+            1.57,
+            0.0,
+            0.0
+          ],
+          "color": "#f8fafc",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.055,
+            0.24,
+            0.022
+          ],
+          "pos": [
+            0.0,
+            0.0,
+            -0.008
+          ],
+          "rot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": "#451a03",
           "emissive": false
         }
       ],
-      "updated_at": "2026-12-21T18:59:02.452063+00:00"
+      "updated_at": "2026-12-24T06:04:24.571342+00:00"
     },
     {
       "slug": "woven_gold_sash_belt",
       "kind": "composite",
       "label": "Woven Gold Sash Belt",
-      "attachment": "ground",
+      "attachment": "pedestal",
       "scale": 1.0,
       "tags": [
+        "bar",
         "belt",
+        "bullion",
+        "ginto",
         "gold",
         "sash",
-        "upavita",
+        "tallano",
         "woven",
         "woven_gold_sash_belt"
       ],
@@ -1619,37 +4891,96 @@
         {
           "shape": "box",
           "size": [
-            0.8,
-            0.15,
-            0.04
+            0.34,
+            0.11,
+            0.16
           ],
           "pos": [
-            0.0,
-            0.1,
+            -0.08,
+            0.055,
             0.0
           ],
           "rot": [
             0.0,
-            0.0,
+            0.1,
             0.0
           ],
-          "color": "#dab03a",
+          "color": "#eab308",
           "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.34,
+            0.11,
+            0.16
+          ],
+          "pos": [
+            0.12,
+            0.055,
+            0.14
+          ],
+          "rot": [
+            0.0,
+            -0.08,
+            0.0
+          ],
+          "color": "#facc15",
+          "emissive": false
+        },
+        {
+          "shape": "box",
+          "size": [
+            0.32,
+            0.1,
+            0.15
+          ],
+          "pos": [
+            0.02,
+            0.16,
+            0.06
+          ],
+          "rot": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "color": "#fde047",
+          "emissive": true
         }
       ],
-      "updated_at": "2026-12-21T04:19:06.025846+00:00"
+      "updated_at": "2026-12-23T21:50:15.191868+00:00"
     }
   ],
   "motifs": [],
   "skill_rules": {
     "clippin_diorama": [
-      "Always verify 3D prop assets load detailed models instead of fallback geometric primitives.",
-      "Ensure key story props like coffee cups or trays are explicitly rendered in character hands.",
-      "Always explicitly render key props mentioned in audio narration.",
-      "Ensure environment assets match the primary narrative location context.",
-      "Match diorama environment directly to historical event locations rather than defaulting to generic interior rooms.",
-      "Ensure diorama scene generation strictly matches narrative crisis settings like fires instead of falling back to default room interiors.",
-      "Ensure prompt environment tags override default indoor sets when dramatic exterior events like house fires are narrated"
+      "Stage silver watch clearly in reveal shot",
+      "Ensure night scenes include visible environmental light sources like streetlamps to define the 3D space.",
+      "Ensure character expressions remain somber or fearful during threatening dialogue beats.",
+      "Ensure primary narration objects like radios are physically present and prioritized over generic photo props.",
+      "Ensure facial expressions shift to fear or shock when narration mentions 'kinabahan' or 'manginig'.",
+      "Always render the cross necklace when mentioned as a key narrative anchor.",
+      "When narration mentions an envelope full of money, prioritize a thick envelope prop over a flat letter to maintain physical consistency.",
+      "Ensure HUD overlays do not intersect with character head boundaries and include specific industry props for niche locations.",
+      "When narration mentions developing photos or specific memories, prioritize 'prop_insert' of the actual photos over generic office furniture.",
+      "Ensure prop labels contain legible text when narration specifies a written name.",
+      "Ensure 'day' mood uses high-key lighting and avoid foreground walls in macro shots.",
+      "Ensure key props like posters contain legible text or icons rather than abstract shapes."
+    ],
+    "clippin_clay_3d": [
+      "Always anchor the scene with the specific prop mentioned in the first two sentences of narration.",
+      "Always include a physical prop when the narration explicitly mentions a character staring at a specific object.",
+      "Ensure props mentioned in narration like watches are explicitly held and visible in medium shots.",
+      "Ensure props mentioned as being handled are explicitly visible in character hands during closeups.",
+      "Sync facial expressions to emotional keywords like 'tawa' or 'sigaw' to avoid emotional mismatch.",
+      "Ensure props mentioned as 'full' or 'heavy' use thicker 3D geometry rather than flat cards.",
+      "Ensure props mentioned in narration like 'turnilyo' or 'oras' are visually prioritized in prop_insert shots.",
+      "Always include specific mechanical props like switches or radios when explicitly mentioned in the script.",
+      "Always include a central prop if it is the primary point of physical interaction in the narration.",
+      "Always anchor character actions to specific props mentioned in narration like faders or switches.",
+      "Always render the primary narration prop in closeup shots to ground the character action.",
+      "Always prioritize the 'prop_insert' beat for the specific object mentioned in the narration (e.g., keys) rather than generic character interactions."
     ],
     "clippin_stickman": [
       "Always pair historical name-drops with specific archive-style cards to maintain viewer engagement.",
