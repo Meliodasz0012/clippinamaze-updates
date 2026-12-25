@@ -1,16 +1,16 @@
 {
-  "latest_version": "5.2.0",
-  "released_at": "2026-12-24",
+  "latest_version": "5.4.0",
+  "released_at": "2026-12-25",
   "changelog": [
-    "✨ 🎯 Gate 1 High-Visibility Active Engine Pill Bar & 1-Click Switcher (`bot/dashboard.py`): May malinaw nang `🎯 ACTIVE ENGINE` banner at 1-click toggle pills (`🧸 Clay3D` | `🚪 Diorama 3D` | `✨ 2.5D Studio` | `📊 Explainer` | `⚡ Higgsfield` | `🤖 Flow`) direkta sa Gate 1 bago mag-Approve — may automatic 2-way sync ng Style Preset at MIDI/MP3 BGM options para hindi na kailanman magkamali ng engine!",
-    "✨ 🎨 Dual-Pass Full-Screen Soft-Focus SVG World Plates + Full Cross-Skill Parity (`engines/clippin_diorama_3d/engine/index.html`, `CharacterStyles.js`, `Stickman25DRig.js`, `clippin_diorama_engine.py`, `clippin_stickman_engine.py`): Nire-render na sa transparent Pass-1/Pass-2 pipeline ang 0-credit AI SVG World Plates sa Diorama 3D (hindi na natatakpan ng blue office wall!), may wearable studio `headphones` na sa LAHAT ng 3 animation skills, may `turn_around_back` sa Diorama 3D, at naka-wire na ang `Stage B` deterministic pre-render pixel QA gate sa Clay3D, Diorama 3D, at 2.5D Studio!",
-    "✨ 🛡️ Global Threat/Suspense Anti-Smile Emotion Guard (`bot/offline_pillar_chassis.py`): Awtomatikong pinipigilan ang nakangiti o kalmadong mukha sa mga threat, horror, stalking, o heartbreak beats across ALL offline animation skills!",
-    "🛠️ 🔇 Fixed Spoken `'Sabi ng Narrator,'` / `'Narrator:'` Meta-Leak (`bot/offline_render_common.py`, `bot/story_builder.py`): Awtomatikong nililinis ng `strip_narrator_meta_leaks()` ang anumang spoken narrator meta-prefix bago ang TTS & subtitles sa LAHAT ng 4 offline skills pati imported scripts!",
-    "🛠️ 🖼️ Fixed Clipped Polaroid Captions Across Both 3D & 2.5D (`DioramaWorlds3D.js`, `PropFactory25D.js`): Pinalitan ng clean 2-line centered auto-wrap + dynamic font fit ang dating 32-char hard cut kaya buo at nababasa hanggang huling letra ang mahahabang Polaroid captions!",
-    "🛠️ 🏠 Fixed Indoor-House-to-Bamboo-Field World Teleportation (`bot/episode_continuity.py`, `bot/clippin_diorama_engine.py`): Naka-lock na sa loob ng bahay (`filipino_home_room`) ang mga eksenang `'nakatitig sa pinto'` / `'loob ng lumang bahay'` imbes na itapon sa `rural_provincial_path`!",
-    "🔐 ClippinAmaze AI Office v5.2.0 Protected Binary Update (70 native .pyd modules + Layer 2 Online License Guard)"
+    "✨ 🎬 Universal Genre Director & Genre-True Story Builder Profiles (`bot/genre_director.py`, `bot/story_builder.py`): May dedikadong directing profiles na ang **Horror**, **Thriller/Mystery**, **Action/Survival**, **Emotional Drama**, **Comedy**, at **Explainer** — mahigpit nang bawal mag-drift sa masayang paresan/lugawan ending (`'Salamat po / Ngumiti ako'`) ang isang Horror story, mas kalmado ang word budget (`1.85 wps` sa Horror) para may tunay na eerie breathing room, at garantisadong may `silence_drop_before` bago ang twist!",
+    "✨ 🎙️ Dynamic Per-Turn Emotion Voice Acting & Suspense Pauses (`bot/genre_director.py`, `bot/claude_anim_engine.py`, `bot/mpt_renderer.py`): Hindi na patag/monotone ang pagbasa — awtomatikong umaangkop bawat linya ang safe TTS emotion adverbs at Gemini acting direction (`[quietly, nervously]` hushed late-night dread sa Horror, `[urgently, dramatically]` sa panic/sigaw `?!`, `[sorrowfully, heartbroken]` sa iyak/pagsisisi, `[warmly, gently]` sa golden flashbacks) kasama ang dramatic inter-turn pauses!",
+    "✨ 🔦 Cross-Skill Horror Darkness, Flashlight Cone, Bulb Flicker, Dutch Tilt & Stalker Framing (`clippin_clay_engine.py`, `clippin_diorama_engine.py`, `clippin_stickman_engine.py`, `engines/*/index.html`): Sabay-sabay na in-upgrade ang **Clay3D**, **Diorama 3D**, at **2.5D Studio** ng `horror_abyss` 65%+ darkness spotlight mask, volumetric `flashlightCone`, eerie `flickerLight`, `horror_tremor`, `dutchTilt`, `creepZoom` dolly-in, at background shadow stalker silhouette!",
+    "🛠️ 🎵 Editor BGM Genre Firewall + 1.45s Sub-Bass Chest-Thump Silence Drops (`bot/editor_engine.py`, `bot/mpt_renderer.py`): Permanenteng hinarang ang `bgm_sad_piano.wav` at `hopeful_outro` piano sa Horror/Thriller stories (awtomatikong rini-route sa dark horror sub-drones/heartbeat stems), at pinalakas sa `1.45s` dead-air silence drop na may `88Hz -> 36Hz` sub-bass impact thump bago ang scare o plot twist!",
+    "🛠️ ✂️ Protected Intentional Dramatic & Suspense Pauses from Gate 3 `TRIM_TAIL` (`bot/voice_quality.py`): Hindi na pinuputol ng auto-cut dead-air scanner ang `1.2s–1.8s` suspense tail holds at `silence_drop_before` openings sa Horror at Mystery clips!",
+    "🛠️ 🧹 Global Foreign-Script Hallucination Sanitizer (`sanitize_script_foreign_glitches` sa `bot/genre_director.py`, `offline_render_common.py`, `gemini_service.py`): Awtomatikong tinatanggal ang ligaw na non-Latin LLM character glitches (gaya ng Bengali/Thai/Cyrillic tokens sa gitna ng Tagalog script) bago pa umabot sa TTS at subtitles!",
+    "🔐 ClippinAmaze AI Office v5.4.0 Protected Binary Update (72 native .pyd modules + Layer 2 Online License Guard)"
   ],
-  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/5.2.0/patch_v5.2.0_protected.zip",
-  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/5.2.0",
-  "sha256": "cd06717c8729fcaaa0d2f6ba650977aef6d76d217aabca71d82eb2268c5ce6aa"
+  "patch_zip_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/download/5.4.0/patch_v5.4.0_protected.zip",
+  "full_installer_url": "https://github.com/Meliodasz0012/clippinamaze-updates/releases/tag/5.4.0",
+  "sha256": "f05b8b5818d33b35516da67a98728b1c4ad81babb0788fdab7ce191bc91827c8"
 }
